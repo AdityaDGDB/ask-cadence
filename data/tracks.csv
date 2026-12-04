@@ -1,0 +1,1201 @@
+track_id,track_name,artist,album,genre,label,release_date,duration_sec,explicit,bpm,energy
+TR00001,Satellite,The Saint Signal,Highway,Pop,Sidewalk Sounds,2019-11-03,249,False,105,0.645
+TR00002,Cherry of Thunder,Glass Motel,Window Sessions,R&B,Sidewalk Sounds,2021-05-11,140,False,66,0.462
+TR00003,Polaroid,Atomic Machines,Polaroid Vol. 1,Rock,Northlight Records,2016-02-03,139,True,113,0.892
+TR00004,Velocity Gold,Odin Wren,Runaway Sessions,Electronic,Sidewalk Sounds,2019-04-18,147,True,132,0.815
+TR00005,Velocity on Gravity,Remy Adeyemi,Rain,R&B,Sidewalk Sounds,2019-05-01,181,False,98,0.54
+TR00006,Static,Atomic Arcade,Summer EP,LO-FI,Kestrel Audio,2024-09-16,162,False,81,0.222
+TR00007,Satellite,Remy Kenji,Rain,electronic,Independent,2016-10-17,144,False,130,0.695
+TR00008,Polaroid,Midnight Arcade,Velocity EP,Electronic,Independent,2024-07-14,218,False,118,0.936
+TR00009,Afterglow,Lunar Foxes,Tides EP,Hip-Hop,Sidewalk Sounds,2025-05-23,248,False,93,0.574
+TR00010,Ocean Echoes,Pale Satellites,Silver Tapes,Pop,Kestrel Audio,2017-03-30,182,False,117,0.706
+TR00011,Heartbeat,Sana Kenji,Paper Sessions,Indie,Sidewalk Sounds,2019-12-05,239,False,92,0.45
+TR00012,Static, Lucky Owls,Skyline Vol. 1,Pop,Northlight Records,2019-11-04,247,False,103,0.735
+TR00013,Rain Tides,Hollow Satellites,Shadows EP,Rock,Bluebird Music,2024-04-30,197,False,144,0.921
+TR00014,Afterglow of Echoes,The Velvet Orchard,Velocity EP,Pop,Bluebird Music,2025-07-17,178,False,106,0.828
+TR00015,Tides Summer,Faded Harbor,Satellite Vol. 2,Rock,Sidewalk Sounds,2018-10-05,216,False,145,0.852
+TR00016,Echoes Neon,The Solar Rivers,Satellite Vol. 2,Electronic,Kestrel Audio,2020-02-20,195,False,120,0.903
+TR00017,Lights,The Wild Atlas,Midnight EP,Rock,Northlight Records,2016-01-18,250,False,105,0.688
+TR00018,Ocean Paper,Crimson Orchard,Wildfire Vol. 2,LATIN,Bluebird Music,2022-01-30,189,True,90,0.626
+TR00019,Summer on Velocity,Rafa Quinn,Daydream EP,  indie ,Northlight Records,2021-04-03,146,False,116,0.594
+TR00020,Cherry on Satellite,Kai Rosen,Echoes Tapes,Electronic,Sidewalk Sounds,2022-10-24,222,False,122,0.798
+TR00021,Horizon on Summer,Zara Wren,Gold Tapes,Electronic,Kestrel Audio,2018-11-16,194,False,127,0.941
+TR00022,Silver ,Pale Ghosts,Daydream EP,Rock,Northlight Records,2019-11-25,198,True,103,0.8
+TR00023,Bloom after Ember,Cass Brandt,Wildfire Vol. 2,Hip-Hop,Kestrel Audio,2019-10-26,267,True,96,0.67
+TR00024,Satellite Echoes,Odin Marsh,Horizon Vol. 2,Hip-Hop,Kestrel Audio,2017-02-01,179,True,96,0.71
+TR00025,Ember Thunder,The Saint Signal,Summer Vol. 2,Hip-Hop,Sidewalk Sounds,2025-10-06,105,False,98,0.723
+TR00026,Window in Gold,Elio Vale,Fever Sessions,R&B,Sidewalk Sounds,2024-04-22,221,False,91,0.403
+TR00027,Heartbeat, The Neon Satellites,Echoes,  pop ,Bluebird Music,2017-09-17,166,False,124,0.869
+TR00028,Shadows for Polaroid,The Midnight Signal,Horizon Tapes,Hip-Hop,Bluebird Music,2017-09-29,210,False,89,0.781
+TR00029,Bloom and Ember,Nova Adeyemi,Cherry Tapes,Pop,Sidewalk Sounds,2019-07-30,196,False,117,0.873
+TR00030,Bloom,Glass Comets,Gold Tapes,Rock,Northlight Records,2017-02-05,236,True,133,0.679
+TR00031,Satellite of Paper,Lior Brandt,Polaroid,Hip-Hop,Sidewalk Sounds,2025-05-02,237,True,100,0.568
+TR00032,Static in Thunder ,Golden Echo,Tides Tapes,Pop ,Kestrel Audio,2025-02-10,302,False,113,0.857
+TR00033,Runaway,Yuki Delacroix,Paper,Electronic,Independent,2024-12-04,175,False,129,0.761
+TR00034,Daydream after Silver,Faded Harbor,Highway Tapes,Rock,Sidewalk Sounds,2016-06-30,212,False,130,0.713
+TR00035,Wildfire,Golden Lanterns,Shadows,hip-hop,Independent,2024-01-12,186,False,94,0.642
+TR00036,Horizon under Ember,Theo Okafor,Midnight Tapes,Latin,Sidewalk Sounds,2025-01-11,227,False,105,0.649
+TR00037,Polaroid after Dreams,Milo Castell,Ocean Vol. 2,Pop,Sidewalk Sounds,2017-04-27,146,True,102,0.572
+TR00038,Echoes Afterglow,Rafa Quinn,Tides Sessions,Indie,Northlight Records,2017-06-18,225,False,118,0.723
+TR00039,Runaway Horizon,Neon Echo,Dreams Vol. 2,Pop,Independent,2023-12-20,242,False,129,0.898
+TR00040,Thunder,The Lunar Ghosts,Window Vol. 1,Electronic,Bluebird Music,2025-04-04,223,True,128,0.939
+TR00041,Summer,Zara Lindqvist,Window Tapes,Electronic,Independent,2025-03-10,205,False,132,0.939
+TR00042,Gold,Wild Motel,Afterglow Vol. 2,Indie,Northlight Records,2023-08-17,241,False,93,0.498
+TR00043,Heartbeat,Pale Machines,Echoes Vol. 2,Pop,Independent,2024-08-27,156,False,114,0.857
+TR00044,Rain under Silver,Paper Satellites,Window Vol. 2,R&B,Sidewalk Sounds,2020-02-21,170,False,91,0.493
+TR00045,Midnight Horizon,Pale Ghosts,Thunder Vol. 1,Pop,Northlight Records,2023-05-10,184,False,108,0.666
+TR00046,Fever of Bloom,Lunar Foxes,Neon Tapes,Latin,Sidewalk Sounds,2023-07-24,197,False,108,0.832
+TR00047,  gravity dreams ,The Wild Atlas,Gold,Lo-Fi,Northlight Records,2018-08-19,183,False,87,0.246
+TR00048,Skyline Tides,Sana Moreau,Echoes Tapes,Hip-Hop,Bluebird Music,2025-04-25,188,True,93,0.564
+TR00049,Midnight Window,Kai Adeyemi,Wildfire EP,R&B,Bluebird Music,2017-10-29,208,False,96,0.511
+TR00050,Rain for Heartbeat,Electric Wolves,Heartbeat Sessions,Rock,Bluebird Music,2024-03-17,158,False,140,0.681
+TR00051,Polaroid under Tides,Saint Wolves,Gravity Sessions,Hip-Hop,Independent,2019-05-23,173,False,80,0.701
+TR00052,Highway Lights,Yuki Delacroix,Cherry EP,Electronic,Independent,2021-03-04,199,False,119,0.773
+TR00053,Ocean Static,Zara Wren,Polaroid Sessions,Electronic,Kestrel Audio,2017-10-21,164,True,131,0.793
+TR00054,Static Midnight,The Velvet Owls,Polaroid EP,R&B,Kestrel Audio,2025-08-03,157,True,69,0.59
+TR00055,Echoes Summer ,Sana Solis,Neon EP,Rock,Northlight Records,2025-02-11,220,False,124,0.837
+TR00056,Ocean,The Glass Signal,Highway Vol. 1,Latin,Kestrel Audio,2024-02-24,230,False,92,0.709
+TR00057,Afterglow Tides,Atomic Ghosts,Silver Tapes,Electronic,Kestrel Audio,2019-10-17,179,True,127,0.747
+TR00058,Lights Window,Jonah Castell,Horizon Vol. 1,Electronic,Sidewalk Sounds,2023-12-11,151,False,122,0.684
+TR00059,Highway of Ocean,Paper Satellites,Echoes Vol. 1,R&B,Sidewalk Sounds,2017-04-18,246,False,100,0.667
+TR00060,Tides Lights,Electric Wolves,Horizon Vol. 1,Rock,Bluebird Music,2019-04-13,208,False,123,0.688
+TR00061,Highway Satellite,Remy Wren,Window EP,Indie,Kestrel Audio,2024-12-06,165,False,131,0.79
+TR00062,Echoes Rain,Yuki Lindqvist,Tides Vol. 2,Lo-Fi,Independent,2016-03-17,220,False,80,0.263
+TR00063,Rain under Summer,crimson atlas,Velocity,Electronic,Independent,2025-03-24,275,False,128,0.815
+TR00064,Window of Afterglow,Sana Solis,Thunder Vol. 2,Electronic,Northlight Records,2018-04-27,237,True,123,0.882
+TR00065,Gold Cherry,Velvet Machines,Daydream EP,Rock,Independent,2017-09-08,246,True,116,0.678
+TR00066,Skyline Daydream,Static Comets,Lights EP,Pop ,Kestrel Audio,2016-04-04,195,False,125,0.587
+TR00067,Polaroid Cherry,Neon Avenue,Afterglow EP,Pop,Sidewalk Sounds,2016-03-10,216,False,96,0.847
+TR00068,Gold,Elio Kenji,Silver Vol. 1,Pop,Bluebird Music,2020-04-16,209,False,120,0.77
+TR00069,Fever on Silver,Midnight Arcade,Bloom,Electronic,Independent,2024-07-29,210,True,131,0.827
+TR00070,Tides for Echoes,Crimson Atlas,Ember EP,Electronic,Independent,2017-06-02,191,False,125,0.854
+TR00071,Ocean under Satellite,Kai Brandt ,Rain EP,Latin,Northlight Records,2022-09-09,188,False,94,0.784
+TR00072,Rain,Pale Ghosts,Rain EP,Rock,Northlight Records,2022-06-06,160,False,139,0.619
+TR00073,Thunder under Afterglow,Nova Moreau,Midnight EP,Pop,Kestrel Audio,2023-08-28,232,False,124,0.748
+TR00074,Bloom after Skyline,Odin Castell,Dreams Vol. 1,Rock,Northlight Records,2025-03-27,210,True,141,0.863
+TR00075,Ember after Gold,The Saint Signal,Silver Tapes,Hip-Hop ,Sidewalk Sounds,2024-12-25,152,False,81,0.721
+TR00076,Velocity,Elio Okafor,Highway Tapes,Rock,Bluebird Music,2018-03-26,158,False,150,0.744
+TR00077,Satellite in Lights,Sana Quinn,Daydream Vol. 1,Electronic,Kestrel Audio,2025-11-23,240,False,124,0.799
+TR00078,Bloom under Skyline,Cass Vale,Gravity,R&B,Sidewalk Sounds,2017-06-23,249,True,94,0.572
+TR00079,Silver Dreams,The Paper Harbor,Wildfire Vol. 2,Jazz,Sidewalk Sounds,2020-10-27,159,False,101,0.513
+TR00080,Paper,Ari Wren,Fever,Pop,Sidewalk Sounds,2019-03-16,180,False,114,0.606
+TR00081,skyline paper,Sana Quinn,Midnight Vol. 1,Electronic,Kestrel Audio,2016-02-28,170,True,125,0.676
+TR00082,Wildfire Ember,Neon Arcade,Midnight Vol. 1,Hip-Hop,Independent,2023-03-17,153,True,83,0.581
+TR00083,Satellite,Lunar Machines,Gravity Vol. 2,Pop,Northlight Records,2023-03-27,179,False,104,0.872
+TR00084,Satellite,Glass Foxes,Cherry Vol. 1,Rock,Northlight Records,2019-09-12,170,False,108,0.687
+TR00085,Velocity after Summer,Saint Avenue,Dreams Vol. 2,R&B,Sidewalk Sounds,2020-08-14,184,False,68,0.624
+TR00086,Neon Gravity,Lunar Machines,Thunder EP,LATIN,Northlight Records,2017-08-17,188,False,95,0.844
+TR00087,Daydream of Lights,Nova Quinn,Dreams Tapes,Electronic,Northlight Records,2018-04-08,166,False,131,0.864
+TR00088,Gold,Milo Quinn,Ember Vol. 1,Pop,Northlight Records,2019-02-17,195,False,98,0.658
+TR00089,Gravity in Tides,Crimson Orchard,Paper EP,Electronic,Bluebird Music,2024-09-22,253,False,132,0.689
+TR00090,Shadows under Neon,Milo Quinn,Tides Vol. 2,Pop,Northlight Records,2023-05-19,254,False,105,0.639
+TR00091,Gravity Static,The Faded Motel,Window Tapes,pop,Northlight Records,2019-12-03,248,True,121,0.629
+TR00092,Heartbeat Rain,rafa quinn,Daydream Sessions,Indie,Northlight Records,2023-06-27,296,False,108,0.709
+TR00093,Velocity Horizon,Neon Echo,Tides Tapes,Pop,Independent,2019-11-15,199,False,104,0.552
+TR00094,Gravity,Lior Lindqvist,Highway Tapes,Pop,Sidewalk Sounds,2020-07-21,154,False,110,0.697
+TR00095,Thunder Skyline,Atomic Motel,Highway Vol. 2,Electronic,Sidewalk Sounds,2025-08-17,254,True,127,0.671
+TR00096,Daydream,Juno Rosen,Afterglow EP,Pop,Sidewalk Sounds,2024-11-21,260,False,107,0.598
+TR00097,Echoes on Ember,Copper Rivers,Afterglow EP,Electronic,Kestrel Audio,2024-07-31,128,True,130,0.876
+TR00098,Echoes,Atomic Machines,Daydream Vol. 2,Rock,Northlight Records,2024-12-30,222,True,119,0.691
+TR00099,Runaway Highway,The Golden Avenue,Heartbeat Tapes,  pop ,Kestrel Audio,2023-11-14,255,False,100,0.754
+TR00100,Afterglow Satellite,Atomic Arcade,Ember Sessions,Lo-Fi,Kestrel Audio,2024-12-05,259,False,71,0.2
+TR00101,Silver Rain,Midnight Arcade,Bloom Vol. 1,Electronic,Independent,2024-10-08,212,False,121,0.864
+TR00102,Window Satellite,Northern Owls,Gold,Electronic,Bluebird Music,2018-02-08,197,False,126,0.912
+TR00103,Echoes,Northern Signal,Midnight Sessions,R&B,Bluebird Music,2020-06-04,260,True,95,0.535
+TR00104,Heartbeat,The Saint Signal,Window EP,Hip-Hop,Sidewalk Sounds,2025-08-12,162,False,85,0.603
+TR00105,Summer,Static Orchard,Lights Vol. 2,Jazz,Northlight Records,2017-08-20,277,False,111,0.39
+TR00106,Wildfire for Fever,Atomic Arcade,Echoes Sessions,Lo-Fi,Kestrel Audio,2022-01-05,180,True,88,0.361
+TR00107,Daydream for Highway,Cass Brandt,Silver,Hip-Hop,Kestrel Audio,2022-03-27,261,True,97,0.758
+TR00108,Velocity Satellite,Elio Wren,Daydream Vol. 2,Rock,Northlight Records,2016-02-17,190,True,138,0.711
+TR00109,Tides Lights,Sana Kenji,Echoes Tapes,Indie,Sidewalk Sounds,2020-02-11,137,False,132,0.656
+TR00110,Neon Cherry,Ivy Ito,Heartbeat Vol. 1,Pop,Kestrel Audio,2023-12-27,127,False,121,0.889
+TR00111,Highway after Polaroid,Lunar Kites,Midnight Tapes,Electronic,Sidewalk Sounds,2016-04-18,136,True,118,0.755
+TR00112,Ocean and Polaroid,The Glass Echo,Paper Vol. 2,Rock,Sidewalk Sounds,2016-09-02,226,False,110,0.619
+TR00113,Velocity and Gold,Wild Arcade,Tides Tapes,Hip-Hop,Bluebird Music,2017-11-02,208,True,100,0.73
+TR00114,Horizon,Cass Marsh,Shadows Sessions,Pop,Independent,2016-08-03,206,False,119,0.615
+TR00115,Runaway Shadows,Neon Arcade,Lights,Rock,Independent,2023-04-24,196,False,134,0.745
+TR00116,Thunder Polaroid,Broken Kites,Ocean Vol. 1,Pop,Bluebird Music,2020-08-25,190,False,97,0.726
+TR00117,Rain,  crimson orchard ,Satellite Sessions,Pop,Bluebird Music,2021-11-03,105,False,104,0.842
+TR00118,Runaway Gravity,Leila Ito,Thunder Sessions,Indie,Kestrel Audio,2018-02-21,260,False,99,0.627
+TR00119, Thunder,The Wild Atlas,Polaroid Sessions,Rock,Northlight Records,2017-08-02,224,False,143,0.843
+TR00120,Skyline,The Golden Arcade,Horizon EP,Latin,Northlight Records,2024-11-06,240,False,93,0.911
+TR00121,Echoes,The Golden Arcade,Ocean Tapes,Latin,Northlight Records,2016-10-05,122,False,105,0.843
+TR00122,Satellite after Summer,Kai Rosen ,Heartbeat Tapes,Electronic,Sidewalk Sounds,2024-07-24,236,True,118,0.953
+TR00123,Ember under Summer,The Solar Rivers,Rain Vol. 1,Electronic,Kestrel Audio,2018-12-31,173,False,132,0.735
+TR00124,Thunder Summer,Glass Signal,Satellite,Lo-Fi ,Bluebird Music,2018-09-08,185,False,70,0.217
+TR00125,Bloom on Window,The Copper Wolves,Daydream Vol. 2,Electronic,Bluebird Music,2020-08-12,243,False,131,0.927
+TR00126,Polaroid of Wildfire,Juno Ito,Horizon Tapes,Rock,Sidewalk Sounds,2024-09-24,233,False,148,0.684
+TR00127,Summer Tides,Leila Ito,Static Vol. 2,Hip-Hop,Kestrel Audio,2019-08-25,191,True,87,0.756
+TR00128,Horizon Paper,Yuki Hart,Velocity Sessions,Hip-Hop,Independent,2024-07-04,154,False,88,0.768
+TR00129,Ocean,Yuki Lindqvist,Thunder EP,Rock,Independent,2020-07-23,168,False,107,0.765
+TR00130,Fever Ember,Yuki Ito,Lights Tapes,hip-hop,Bluebird Music,2023-05-25,243,False,90,0.673
+TR00131,Rain Ocean,Neon Echo,Echoes,Pop,Independent,2022-01-07,245,False,105,0.752
+TR00132,Silver on Window,Milo Quinn,Gravity EP,Pop,Northlight Records,2019-10-26,220,False,128,0.617
+TR00133,Cherry and Satellite,Hollow Satellites,Paper Sessions,Rock,Bluebird Music,2020-07-27,220,False,146,0.782
+TR00134,Tides Cherry,Static Comets,Summer Tapes,Pop,Kestrel Audio,2019-06-24,174,False,103,0.624
+TR00135,Static on Shadows,Crimson Orchard,Heartbeat,Latin,Bluebird Music,2017-05-05,264,True,93,0.733
+TR00136,Gravity Horizon,Northern Orchard,Bloom Vol. 2,Indie,Bluebird Music,2018-03-02,252,False,98,0.568
+TR00137,highway tides,Saint Wolves,Fever EP,Hip-Hop,Independent,2021-01-19,195,True,95,0.823
+TR00138,Ocean Ember,Golden Lanterns,Ocean Vol. 2,Hip-Hop,Independent,2022-05-01,172,True,83,0.821
+TR00139,Heartbeat Highway,Zara Lindqvist,Skyline,Pop,Independent,2024-10-24,179,True,97,0.553
+TR00140,Bloom,Lior Brandt,Ember Vol. 1,Pop,Sidewalk Sounds,2024-07-06,265,False,124,0.645
+TR00141,Paper of Satellite,The Paper Signal,Highway Vol. 1,Rock,Bluebird Music,2022-03-20,243,False,128,0.663
+TR00142,Satellite on Tides,Atomic Comets,Neon EP,Indie,Northlight Records,2023-06-27,180,False,90,0.682
+TR00143,Wildfire for Highway,Remy Adeyemi,Cherry,R&B,Sidewalk Sounds,2025-05-08,187,False,100,0.662
+TR00144,Polaroid after Tides,Wild Motel,Wildfire EP, Pop,Northlight Records,2021-04-20,169,True,109,0.743
+TR00145,afterglow of tides,Cass Hart,Summer Sessions,Hip-Hop,Independent,2018-06-04,196,False,82,0.788
+TR00146,Wildfire and Heartbeat,Sana Quinn,Polaroid,Electronic,Kestrel Audio,2024-12-05,211,False,129,0.799
+TR00147,Velocity Skyline,Ari Brandt,Tides Tapes,Lo-Fi,Kestrel Audio,2022-02-28,233,False,78,0.333
+TR00148,Highway after Thunder,The Neon Tigers,Ember Vol. 1,R&B,Kestrel Audio,2016-06-18,145,False,97,0.397
+TR00149,Polaroid,Atomic Satellites,Rain,R&B,Bluebird Music,2025-08-15,212,False,85,0.526
+TR00150,Horizon after Echoes,Electric Parade,Dreams Tapes,Electronic,Kestrel Audio,2025-10-09,187,False,129,0.746
+TR00151,Rain for Echoes,Zara Lindqvist,Polaroid Vol. 2,Pop,Independent,2025-07-29,151,False,129,0.65
+TR00152,Fever and Paper,Elio Castell,Velocity Tapes,Rock,Independent,2023-04-22,179,False,102,0.726
+TR00153,Midnight under Window,Silent Tides,Heartbeat Vol. 1, Rock,Northlight Records,2024-10-21,128,False,120,0.938
+TR00154,Skyline after Fever,Glass Signal,Afterglow Tapes,Hip-Hop,Bluebird Music,2024-10-28,270,False,82,0.606
+TR00155,Shadows in Paper,Lunar Kites,Runaway,Electronic,Sidewalk Sounds,2020-04-18,215,False,127,0.667
+TR00156,Cherry of Echoes,Silent Avenue,Neon Vol. 2, Electronic,Kestrel Audio,2025-06-17,200,False,126,0.827
+TR00157,Skyline Velocity,Glass Comets,Polaroid Vol. 2,R&B,Northlight Records,2025-06-27,255,True,87,0.506
+TR00158,Echoes,Saint Wolves,Window EP,Hip-Hop,Independent,2024-04-26,105,False,89,0.557
+TR00159,Tides of Velocity,Odin Delacroix,Paper Vol. 2,Pop,Kestrel Audio,2022-12-04,150,False,108,0.853
+TR00160,Silver under Neon,PALE GHOSTS,Wildfire Sessions,  rock ,Northlight Records,2018-11-08,193,True,103,0.662
+TR00161,Thunder,The Solar Rivers,Echoes Sessions,Electronic,Kestrel Audio,2019-02-23,189,True,129,0.854
+TR00162,Highway Velocity,The Atomic Harbor,Velocity Vol. 1,Hip-Hop,Bluebird Music,2023-01-12,217,True,80,0.692
+TR00163,Velocity,Lunar Owls,Skyline Sessions,Pop,Kestrel Audio,2016-09-26,156,False,95,0.75
+TR00164,Cherry Dreams,Cass Okafor,Lights Tapes,Indie,Northlight Records,2018-04-03,188,False,129,0.734
+TR00165,Runaway,THE PAPER SIGNAL,Neon EP,Rock,Bluebird Music,2016-06-20,257,False,121,0.725
+TR00166,Fever Echoes,Juno Ito,Horizon,R&B,Sidewalk Sounds,2016-08-10,242,False,88,0.633
+TR00167,Bloom after Skyline,The Copper Wolves,Runaway Vol. 1,Hip-Hop,Bluebird Music,2025-05-06,183,False,85,0.744
+TR00168,Fever,The Static Gardens,Neon Sessions,Lo-Fi,Northlight Records,2024-03-19,231,False,90,0.159
+TR00169,Shadows,Remy Solis,Lights EP,Electronic,Northlight Records,2025-04-28,139,False,131,0.746
+TR00170,Gold after Paper,Midnight Arcade,Rain Vol. 2,Electronic,Independent,2022-03-20,257,False,128,0.938
+TR00171,Tides Midnight,Yuki Delacroix,Dreams Vol. 2,Electronic,Independent,2023-07-10,236,False,125,0.941
+TR00172,Rain on Window,The Glass Signal,Shadows Vol. 1,Latin,Kestrel Audio,2023-02-17,184,False,97,0.765
+TR00173,Gravity for Satellite,Northern Signal,Bloom Tapes,R&B,Bluebird Music,2018-03-26,218,False,72,0.581
+TR00174,Polaroid in Paper,Crimson Atlas,Static Tapes,Electronic,Independent,2021-04-08,223,False,120,0.694
+TR00175,Rain Daydream,Elio Castell,Velocity Sessions,Pop,Independent,2023-10-17,216,False,125,0.61
+TR00176,Rain,The Paper Harbor,Wildfire Vol. 1,Jazz,Sidewalk Sounds,2022-02-14,258,False,84,0.28
+TR00177,Thunder,Faded Kites,Polaroid Vol. 2,R&B,Kestrel Audio,2022-01-05,138,False,72,0.383
+TR00178,Silver Thunder,Pale Ghosts,Silver Tapes,Rock,Northlight Records,2018-01-22,156,False,130,0.876
+TR00179,Highway,The Glass Signal,Ocean EP,Latin,Kestrel Audio,2021-05-24,164,False,90,0.827
+TR00180,Dreams Echoes,Crimson Orchard,Shadows EP,Latin,Bluebird Music,2019-03-23,175,False,103,0.781
+TR00181,Rain and Polaroid,Paper Lanterns,Daydream,Hip-Hop,Kestrel Audio,2020-02-21,256,True,87,0.684
+TR00182,Wildfire after Heartbeat,Glass Comets,Ocean Tapes,R&B,Northlight Records,2024-01-06,265,False,92,0.381
+TR00183,Daydream for Velocity,Saint Rivers,Tides Vol. 1,pop,Independent,2022-01-14,282,False,128,0.65
+TR00184,Gold Gravity,Elio Okafor,Cherry,Pop,Bluebird Music,2019-07-10,210,False,107,0.731
+TR00185,Cherry Cherry,Cass Solis,Runaway Vol. 1,Hip-Hop,Kestrel Audio,2021-10-27,177,True,83,0.718
+TR00186,Shadows for Shadows,Crimson Orchard,Polaroid Tapes,Latin,Bluebird Music,2025-07-30,190,False,104,0.818
+TR00187,Midnight,Lunar Machines,Thunder EP,Pop,Northlight Records,2020-06-17,199,False,110,0.651
+TR00188,Rain on Echoes,Lior Kenji,Rain,Lo-Fi,Kestrel Audio,2024-10-02,204,False,76,0.3
+TR00189,Fever Gold,The Wild Orchard,Ember Sessions,Rock,Northlight Records,2022-10-22,178,False,148,0.9
+TR00190,Bloom,Theo Okafor,Bloom Vol. 1,Latin,Sidewalk Sounds,2025-06-07,152,False,108,0.641
+TR00191,Cherry Daydream,Yuki Delacroix,Runaway EP,R&B,Independent,2022-08-26,202,False,71,0.464
+TR00192,Polaroid Wildfire,Pale Satellites,Thunder,Pop,Kestrel Audio,2021-08-22,199,False,118,0.849
+TR00193,Midnight after Highway,Electric Echo,Silver Vol. 1,R&B,Northlight Records,2025-07-22,228,False,95,0.632
+TR00194,Echoes,Zara Wren,Heartbeat Vol. 1,Electronic,Kestrel Audio,2017-09-12,272,True,120,0.67
+TR00195,Wildfire and Skyline,Sana Delacroix,Cherry Sessions,Electronic,Independent,2021-02-10,173,False,127,0.716
+TR00196,Cherry,Elio Wren,Ocean Vol. 1,Rock,Northlight Records,2018-12-28,224,False,129,0.821
+TR00197,Daydream Neon,The Saint Gardens,Echoes,Rock ,Sidewalk Sounds,2020-06-26,196,False,117,0.911
+TR00198,Summer Satellite,Neon Arcade,Ocean Tapes,Rock,Independent,2016-02-22,235,False,106,0.633
+TR00199,Ocean,Broken Arcade,Window EP,Hip-Hop,Northlight Records,2023-01-21,213,True,84,0.589
+TR00200,Bloom for Afterglow,Leila Ito,Rain Vol. 2,Indie,Kestrel Audio,2025-07-06,269,False,130,0.7
+TR00201,Cherry on Midnight,Sana Kenji,Thunder EP,Indie,Sidewalk Sounds,2019-11-25,208,False,98,0.538
+TR00202,Polaroid,Wild Arcade,Midnight Sessions,Hip-Hop,Bluebird Music,2024-10-26,209,False,86,0.674
+TR00203,Window after Window,Elio Kenji,Gold Vol. 2,Pop,Bluebird Music,2016-12-27,213,False,112,0.65
+TR00204,Rain,Milo Adeyemi,Afterglow EP,Hip-Hop,Kestrel Audio,2018-11-23,117,False,95,0.606
+TR00205,Afterglow Gravity,Copper Owls,Dreams EP,HIP-HOP,Sidewalk Sounds,2018-06-20,143,False,91,0.689
+TR00206,Heartbeat,The Velvet Atlas,Polaroid Tapes,Electronic,Sidewalk Sounds,2017-11-29,238,False,131,0.733
+TR00207,Window after Afterglow, Zara Kenji,Runaway,Pop,Kestrel Audio,2024-07-22,211,False,125,0.686
+TR00208,Ember and Polaroid,The Golden Arcade,Dreams Sessions,Latin ,Northlight Records,2023-06-02,156,False,103,0.704
+TR00209,Gravity,Crimson Orchard,Lights EP,Rock,Bluebird Music,2016-04-13,208,False,143,0.817
+TR00210,Highway in Tides,Sana Marsh,Cherry Vol. 1,Hip-Hop,Sidewalk Sounds,2025-10-22,175,False,80,0.757
+TR00211,Afterglow for Velocity,Theo Okafor,Rain Vol. 2,Latin,Sidewalk Sounds,2017-08-24,167,False,109,0.893
+TR00212,Shadows Skyline,Elio Delacroix,Window,Hip-Hop,Northlight Records,2025-06-02,258,True,80,0.736
+TR00213,Window Fever,Leila Ito,Lights Vol. 2,Indie,Kestrel Audio,2017-10-26,196,False,96,0.609
+TR00214,Window under Tides,Copper Owls,Heartbeat EP,Hip-Hop,Sidewalk Sounds,2024-09-19,245,True,82,0.554
+TR00215,Thunder after Skyline,Lucky Owls,Bloom Vol. 2,Pop,Northlight Records,2017-01-31,219,False,108,0.886
+TR00216,Rain Thunder,Odin Rosen,Cherry,Pop,Independent,2025-08-13,208,False,122,0.859
+TR00217,Paper Afterglow,Midnight Mirrors,Skyline Vol. 1,Latin,Bluebird Music,2020-05-12,208,False,109,0.677
+TR00218,Skyline on Afterglow,Pale Satellites,Summer Vol. 2,POP,Kestrel Audio,2020-10-23,162,False,114,0.552
+TR00219,Lights,Yuki Ito ,Satellite EP,Hip-Hop,Bluebird Music,2022-04-02,169,True,89,0.578
+TR00220,Polaroid in Tides,The Glass Ghosts,Highway Vol. 2,Pop,Sidewalk Sounds,2017-07-16,244,False,97,0.806
+TR00221,Cherry,Broken Atlas,Midnight,Hip-Hop,Northlight Records,2024-05-03,173,True,100,0.665
+TR00222,Midnight Lights,Pale Machines,Afterglow Vol. 2,Pop,Independent,2025-02-06,160,False,100,0.628
+TR00223,Heartbeat Daydream,Electric Echo,Satellite Tapes,R&B,Northlight Records,2019-02-17,178,False,77,0.546
+TR00224,Ocean of Thunder,Milo Quinn,Cherry Vol. 2,Pop,Northlight Records,2020-05-28,208,False,114,0.609
+TR00225,Afterglow of Midnight,The Paper Tigers,Ember,Electronic,Sidewalk Sounds,2023-01-15,296,False,131,0.925
+TR00226,Polaroid Summer,The Paper Tigers,Dreams Vol. 2,  electronic ,Sidewalk Sounds,2024-08-04,237,False,122,0.831
+TR00227,Static,Lunar Kites,Bloom Sessions,Electronic,Sidewalk Sounds,2021-10-01,110,True,128,0.74
+TR00228,Window Midnight,The Wandering Tigers,Tides Vol. 2,Electronic,Kestrel Audio,2024-11-19,226,False,120,0.716
+TR00229,Tides Daydream,Wild Arcade,Cherry EP,Hip-Hop,Bluebird Music,2016-04-30,184,False,96,0.633
+TR00230,Summer,Lunar Machines,Daydream,Latin,Northlight Records,2020-03-03,184,False,102,0.767
+TR00231,Lights on Horizon,Static Comets,Satellite Vol. 2,Hip-Hop,Kestrel Audio,2021-09-07,135,False,89,0.757
+TR00232,Paper and Neon,The Lunar Ghosts,Rain EP,  electronic ,Bluebird Music,2024-05-01,186,False,120,0.89
+TR00233,Bloom,Neon Arcade,Rain Sessions,Rock,Independent,2022-07-12,209,False,136,0.814
+TR00234,Polaroid Satellite,Atomic Comets,Skyline Tapes,Indie,Northlight Records,2016-01-07,150,False,121,0.59
+TR00235,Bloom,Midnight Owls,Dreams Sessions,Pop,Kestrel Audio,2021-09-23,249,False,126,0.791
+TR00236,Echoes,Saint Lanterns,Static Vol. 2,Pop,Kestrel Audio,2025-08-08,294,True,124,0.839
+TR00237,Heartbeat in Velocity,The Glass Ghosts,Runaway Tapes,POP,Sidewalk Sounds,2024-10-19,156,True,128,0.866
+TR00238,Rain after Satellite,Cass Solis,Rain Vol. 1,R&B,Kestrel Audio,2023-09-21,230,False,77,0.659
+TR00239,Paper under Ember,Sana Moreau,Skyline Sessions,Hip-Hop,Bluebird Music,2025-10-11,166,False,96,0.734
+TR00240,Wildfire Lights,Atomic Motel,Heartbeat Vol. 1,Electronic,Sidewalk Sounds,2016-01-07,199,False,129,0.904
+TR00241,Fever Gravity,Crimson Orchard,Tides Vol. 1,Latin,Bluebird Music,2018-11-10,200,False,97,0.669
+TR00242,Gravity in Bloom,Mira Quinn,Heartbeat Tapes,Indie,Northlight Records,2021-09-03,203,False,131,0.54
+TR00243,HIGHWAY THUNDER,Lior Brandt,Rain Vol. 1,POP,Sidewalk Sounds,2016-08-03,204,True,114,0.663
+TR00244,Wildfire,Crimson Orchard,Dreams Vol. 2,Latin,Bluebird Music,2016-03-13,167,True,108,0.834
+TR00245,Velocity,Wild Motel,Cherry Tapes,Indie,Northlight Records,2024-09-22,169,False,121,0.597
+TR00246,Gravity,The Copper Motel,Dreams Vol. 2,Pop,Kestrel Audio,2022-09-05,174,False,121,0.566
+TR00247,Velocity and Neon,Faded Kites,Gravity Sessions,R&B,Kestrel Audio,2020-05-15,190,False,66,0.641
+TR00248,Satellite Polaroid,Northern Orchard,Wildfire Vol. 1,Indie,Bluebird Music,2017-12-24,171,False,116,0.771
+TR00249,Summer in Wildfire,Rafa Marsh,Neon Tapes,Rock,Sidewalk Sounds,2024-12-28,203,False,140,0.787
+TR00250,Horizon Echoes,Esme Moreau,Tides Tapes,Hip-Hop,Kestrel Audio,2023-01-11,214,True,89,0.615
+TR00251,Ocean,The Northern Atlas,Lights Tapes,Electronic,Independent,2018-08-04,180,False,122,0.906
+TR00252,Ember of Horizon,The Faded Motel,Wildfire Vol. 1,Rock,Northlight Records,2023-01-10,243,False,106,0.782
+TR00253,  dreams echoes ,  remy adeyemi ,Echoes Vol. 1,R&B,Sidewalk Sounds,2018-01-12,189,False,72,0.355
+TR00254,Echoes Bloom,Faded Kites,Gold Tapes,R&B,Kestrel Audio,2024-10-17,176,True,86,0.539
+TR00255,Afterglow for Cherry,Lunar Saints,Ocean Vol. 1,Pop,Independent,2025-11-17,188,False,124,0.584
+TR00256,Midnight in Shadows,The Lunar Ghosts,Wildfire EP, Hip-Hop,Bluebird Music,2016-07-17,197,False,80,0.57
+TR00257,Cherry Satellite,The Velvet Atlas,Echoes Vol. 2,Electronic,Sidewalk Sounds,2022-10-20,163,False,124,0.845
+TR00258,Neon and Dreams,Elio Ito,Wildfire Vol. 2,Electronic,Independent,2019-02-13,147,False,120,0.869
+TR00259,Highway after Afterglow,Remy Wren,Highway,Indie,Kestrel Audio,2024-03-12,231,False,121,0.658
+TR00260,Gravity after Lights,Electric Wolves,Window Vol. 2,Rock,Bluebird Music,2020-09-25,141,False,112,0.672
+TR00261,Silver under Cherry,The Paper Harbor,Daydream Tapes,Rock,Sidewalk Sounds,2018-04-12,213,False,103,0.6
+TR00262,Daydream under Echoes,Atomic Ghosts,Dreams,Electronic,Kestrel Audio,2019-02-14,193,False,120,0.712
+TR00263,Satellite Satellite,The Static Tides,Tides,Electronic,Bluebird Music,2022-05-22,105,True,128,0.916
+TR00264,Window,Milo Ito,Gravity Vol. 2,ROCK,Independent,2017-03-22,252,False,146,0.683
+TR00265,Static Polaroid,Pale Satellites,Ocean Tapes,Pop,Kestrel Audio,2018-08-08,198,False,112,0.713
+TR00266,Neon,The Glass Signal,Horizon Vol. 2,Latin,Kestrel Audio,2017-07-02,156,True,100,0.771
+TR00267,Wildfire on Cherry,Velvet Arcade,Horizon,R&B,Northlight Records,2023-08-10,211,False,75,0.551
+TR00268,Tides Ocean,The Glass Signal,Shadows Tapes,Latin,Kestrel Audio,2020-11-19,174,False,98,0.875
+TR00269,Rain and Gold,Elio Delacroix,Wildfire Sessions,Hip-Hop,Northlight Records,2024-02-03,257,False,95,0.776
+TR00270,Paper in Cherry,Silent Avenue,Heartbeat Tapes,  electronic ,Kestrel Audio,2022-09-13,194,False,125,0.749
+TR00271,Window Polaroid,Pale Gardens,Gravity EP,Rock,Sidewalk Sounds,2019-02-16,244,False,133,0.839
+TR00272,  bloom highway ,The Velvet Owls,Gold,R&B,Kestrel Audio,2018-10-31,185,False,77,0.532
+TR00273,Velocity Shadows,Solar Satellites,Heartbeat Vol. 2,Hip-Hop,Bluebird Music,2022-12-21,162,False,100,0.587
+TR00274,Rain of Rain,The Lucky Harbor,Runaway EP,Pop,Independent,2023-02-25,141,False,115,0.64
+TR00275,Heartbeat Shadows,Broken Kites,Fever Vol. 2,Hip-Hop,Bluebird Music,2018-06-27,160,True,97,0.781
+TR00276,Highway of Neon,velvet machines,Summer Vol. 1,Rock,Independent,2025-04-01,240,False,140,0.6
+TR00277,Daydream Gravity,Elio Delacroix,Polaroid Vol. 1,Hip-Hop,Northlight Records,2025-05-17,151,False,82,0.712
+TR00278,Cherry,Rafa Moreau,Ocean EP,Rock,Kestrel Audio,2023-05-20,241,False,121,0.628
+TR00279,Static Window,Sana Moreau,Highway,Hip-Hop,Bluebird Music,2019-08-18,187,False,94,0.771
+TR00280,Tides on Neon,The Crimson Owls,Afterglow Sessions,Indie,Northlight Records,2018-05-26,162,True,93,0.535
+TR00281,Runaway under Lights,Faded Kites,Static,R&B,Kestrel Audio,2023-03-12,241,False,67,0.435
+TR00282,Paper Neon,The Solar Harbor,Midnight Sessions,  indie ,Northlight Records,2018-06-05,250,False,117,0.535
+TR00283,Satellite Echoes,Midnight Mirrors,Rain EP,R&B,Bluebird Music,2024-02-16,234,False,75,0.594
+TR00284,Highway Window,Wild Arcade,Ocean Sessions,Hip-Hop,Bluebird Music,2018-07-17,217,True,82,0.762
+TR00285,Polaroid,Static Lanterns,Bloom Vol. 2,Rock,Northlight Records,2016-10-29,176,False,144,0.613
+TR00286,  horizon and thunder ,Yuki Lindqvist,Highway Vol. 2,Rock ,Independent,2022-09-07,214,False,148,0.945
+TR00287,Heartbeat Fever,Sana Castell,Tides Tapes,Indie,Independent,2018-09-06,253,True,113,0.514
+TR00288,Static,The Paper Tigers,Rain Tapes,Electronic,Sidewalk Sounds,2017-12-22,281,False,125,0.82
+TR00289,Thunder in Echoes,Neon Arcade,Highway Tapes,Rock,Independent,2021-06-13,198,False,114,0.626
+TR00290,Runaway Rain,Milo Quinn,Cherry EP, Pop,Northlight Records,2021-10-28,124,False,103,0.561
+TR00291,Thunder in Wildfire,Crimson Arcade,Paper Vol. 2,Electronic,Kestrel Audio,2022-03-30,282,True,131,0.822
+TR00292,Gravity under Silver,Northern Orchard,Silver Vol. 2,Indie,Bluebird Music,2020-05-01,190,False,127,0.779
+TR00293,Static on Daydream,Zara Wren,Afterglow Vol. 1,Electronic,Kestrel Audio,2024-04-10,208,True,129,0.784
+TR00294,Summer,Golden Motel,Runaway Vol. 2,Electronic,Sidewalk Sounds,2016-02-12,256,False,118,0.972
+TR00295,Skyline Runaway,The Atomic Harbor,Neon Vol. 1,Hip-Hop,Bluebird Music,2016-12-19,233,True,93,0.776
+TR00296,Ocean Wildfire,Remy Adeyemi,Skyline Sessions,R&B,Sidewalk Sounds,2016-06-08,182,True,88,0.513
+TR00297,Dreams in Wildfire,Sana Moreau,Dreams,Hip-Hop,Bluebird Music,2018-08-21,207,False,96,0.754
+TR00298,Ember on Velocity,Lior Kenji,Neon Tapes,Lo-Fi,Kestrel Audio,2016-06-14,169,False,84,0.176
+TR00299,Paper Bloom,Yuki Quinn,Dreams Vol. 2,Hip-Hop,Bluebird Music,2022-04-25,213,True,97,0.83
+TR00300,Fever Neon,The Glass Signal,Wildfire Vol. 1,Latin,Kestrel Audio,2025-06-16,202,False,110,0.807
+TR00301,Afterglow,Static Orchard,Paper EP,Jazz,Northlight Records,2020-07-25,210,False,134,0.217
+TR00302,Velocity,Elio Kenji,Lights Tapes,pop,Bluebird Music,2016-01-23,243,False,97,0.898
+TR00303,Static Echoes,Lunar Foxes,Horizon Sessions,Pop,Sidewalk Sounds,2022-03-07,240,False,104,0.882
+TR00304,Velocity on Velocity,Nova Wren,Lights Vol. 2,R&B,Independent,2025-11-13,185,False,93,0.469
+TR00305,Ember and Summer,Atomic Machines,Cherry Sessions,Rock,Northlight Records,2025-04-01,179,False,133,0.678
+TR00306,Afterglow under Ocean,Atomic Arcade,Heartbeat,Hip-Hop,Kestrel Audio,2017-03-28,253,True,84,0.765
+TR00307,Horizon Afterglow,Ari Okafor,Thunder Vol. 1,Pop,Kestrel Audio,2025-03-30,187,False,122,0.805
+TR00308,Horizon Polaroid,Saint Avenue,Window Sessions,Electronic,Sidewalk Sounds,2017-05-18,275,True,128,0.952
+TR00309,Satellite,The Copper Motel,Tides Sessions,Pop,Kestrel Audio,2024-10-23,219,False,126,0.746
+TR00310,Polaroid Ember,Ari Brandt,Rain Vol. 1,Lo-Fi,Kestrel Audio,2025-03-03,174,False,90,0.223
+TR00311,Skyline Polaroid,Zara Wren,Polaroid,Electronic,Kestrel Audio,2025-10-05,221,False,118,0.929
+TR00312,Bloom Skyline,Electric Parade,Heartbeat EP,Electronic,Kestrel Audio,2024-12-30,169,False,128,0.959
+TR00313,Paper Echoes,Esme Moreau,Bloom,Indie,Kestrel Audio,2020-08-16,192,False,112,0.729
+TR00314,Highway,Lior Kenji,Ember Vol. 1,Lo-Fi,Kestrel Audio,2021-11-21,169,False,72,0.185
+TR00315,Wildfire in Horizon,Electric Wolves,Satellite,Rock,Bluebird Music,2024-08-15,222,False,108,0.943
+TR00316,POLAROID SILVER,Crimson Arcade,Heartbeat Vol. 1,electronic,Kestrel Audio,2016-08-08,227,True,122,0.664
+TR00317,Summer of Lights,Faded Harbor,Cherry EP,Rock,Sidewalk Sounds,2025-08-16,230,False,115,0.777
+TR00318,Paper,The Crimson Machines,Dreams Vol. 2,Electronic,Sidewalk Sounds,2024-04-11,244,False,125,0.771
+TR00319,Cherry Window,Yuki Quinn,Ember EP,Hip-Hop,Bluebird Music,2019-06-07,218,True,91,0.761
+TR00320,Velocity Runaway,Lior Brandt,Midnight Vol. 2,Hip-Hop,Sidewalk Sounds,2019-01-09,218,True,93,0.607
+TR00321,Tides,  esme delacroix ,Ocean Sessions,Indie,Independent,2018-02-21,230,False,96,0.697
+TR00322,Fever Daydream,Lucky Owls ,Bloom,Pop,Northlight Records,2025-05-26,236,False,112,0.815
+TR00323,Bloom,Yuki Lindqvist,Shadows Vol. 1,Rock,Independent,2022-08-19,148,False,106,0.858
+TR00324,Echoes Lights,Atomic Comets,Tides Vol. 1,Indie,Northlight Records,2023-02-22,205,False,132,0.599
+TR00325,Summer after Static,The Saint Gardens,Echoes Vol. 1,Latin,Sidewalk Sounds,2018-12-15,194,False,99,0.883
+TR00326,Ember Tides,Kai Rosen,Polaroid Vol. 1, Electronic,Sidewalk Sounds,2017-08-02,208,False,120,0.817
+TR00327,Cherry after Velocity,Zara Kenji,Satellite EP,Pop,Kestrel Audio,2023-07-01,166,True,116,0.683
+TR00328,Horizon Ocean,Golden Orchard,Paper Sessions,Pop,Kestrel Audio,2020-03-20,258,False,97,0.711
+TR00329,Polaroid Summer,Theo Quinn,Highway Vol. 1,Hip-Hop,Kestrel Audio,2017-07-31,253,True,96,0.793
+TR00330,Fever,Kai Brandt,Dreams EP,Latin,Northlight Records,2024-03-18,240,False,99,0.919
+TR00331,  highway wildfire ,The Golden Arcade,Polaroid Vol. 1,Latin,Northlight Records,2018-01-17,222,False,99,0.761
+TR00332,Shadows for Runaway,Kai Rosen,Rain Vol. 2,Electronic,Sidewalk Sounds,2023-10-17,274,False,128,0.967
+TR00333,Silver for Heartbeat,Yuki Delacroix,Gold Tapes,Electronic,Independent,2022-05-06,203,False,124,0.755
+TR00334,Shadows under Gold,The Solar Rivers,Summer Tapes,Electronic,Kestrel Audio,2021-11-06,136,False,122,0.803
+TR00335,Paper Bloom,Sana Marsh,Rain,Hip-Hop,Sidewalk Sounds,2020-11-20,266,False,80,0.567
+TR00336,Thunder Skyline,Kai Brandt,Satellite Tapes,Latin,Northlight Records,2025-02-10,122,True,106,0.899
+TR00337,Shadows,Yuki Lindqvist,Ember EP,Rock,Independent,2017-04-11,179,False,147,0.86
+TR00338,Bloom Afterglow,Copper Rivers,Tides Vol. 2,Electronic,Kestrel Audio,2024-02-27,251,False,119,0.754
+TR00339,Lights,Yuki Quinn,Summer,Hip-Hop,Bluebird Music,2024-11-11,258,False,81,0.757
+TR00340,Skyline Ember,Paper Lanterns,Window Sessions,Hip-Hop,Kestrel Audio,2019-01-15,193,False,92,0.828
+TR00341,Horizon,Wild Motel,Echoes,Indie,Northlight Records,2025-03-25,196,False,121,0.588
+TR00342,highway,The Crimson Machines,Neon EP,Indie,Sidewalk Sounds,2018-04-29,210,False,125,0.695
+TR00343,Afterglow after Satellite,Broken Arcade,Echoes Vol. 2,Hip-Hop,Northlight Records,2020-07-29,225,False,100,0.779
+TR00344,Polaroid Satellite,The Paper Harbor,Velocity Tapes,Jazz,Sidewalk Sounds,2020-04-30,216,True,103,0.264
+TR00345,Midnight,Yuki Lindqvist,Paper Sessions,Lo-Fi,Independent,2016-02-20,170,False,72,0.437
+TR00346,Runaway after Tides,Ari Solis,Bloom EP,Latin,Independent,2024-07-14,229,False,102,0.642
+TR00347,Fever Thunder,Zara Wren,Velocity EP,Electronic,Kestrel Audio,2024-01-30,208,False,127,0.876
+TR00348,Daydream Dreams,Electric Parade,Shadows Sessions,Electronic,Kestrel Audio,2025-09-03,248,True,118,0.667
+TR00349,Static of Shadows,Lucky Echo,Skyline Tapes,Electronic,Sidewalk Sounds,2019-07-30,255,False,122,0.706
+TR00350,Silver Lights,Neon Tigers,Tides EP,Pop,Independent,2022-07-27,194,False,122,0.649
+TR00351,Echoes Silver,The Lucky Harbor,Afterglow Sessions,Hip-Hop,Independent,2024-06-03,210,True,95,0.628
+TR00352,Static,Zara Wren,Tides Vol. 1,Electronic,Kestrel Audio,2025-07-28,217,False,131,0.888
+TR00353,Paper Bloom,Faded Kites,Gravity Vol. 2,R&B,Kestrel Audio,2021-08-15,207,False,80,0.619
+TR00354,Ember on Skyline,Atomic Comets,Lights Sessions,Indie,Northlight Records,2024-11-27,179,True,135,0.664
+TR00355, Static Afterglow,Remy Wren,Satellite Tapes,Indie,Kestrel Audio,2025-08-05,251,False,93,0.698
+TR00356,Gold Daydream,Cass Vale,Window Vol. 1,R&B,Sidewalk Sounds,2024-06-15,150,False,74,0.392
+TR00357,Satellite Cherry,The Paper Tigers,Fever Vol. 1,Electronic,Sidewalk Sounds,2025-06-08,167,False,127,0.79
+TR00358,Silver of Static,Saint Signal,Midnight,R&B,Independent,2025-11-23,218,False,74,0.676
+TR00359,Ocean after Polaroid,CASS MARSH,Horizon Tapes,Pop,Independent,2025-12-01,171,True,99,0.871
+TR00360,Shadows and Shadows,Milo Adeyemi,Ember,Hip-Hop ,Kestrel Audio,2024-01-17,200,False,85,0.786
+TR00361,Afterglow for Shadows,Kai Rosen,Dreams Tapes,Electronic,Sidewalk Sounds,2024-07-10,305,False,128,0.685
+TR00362,Polaroid Runaway,Crimson Orchard,Tides EP,Latin,Bluebird Music,2025-09-08,258,False,109,0.715
+TR00363,Satellite Satellite,Midnight Arcade,Fever Sessions,Electronic,Independent,2023-10-28,219,False,124,0.928
+TR00364,Lights,Cass Okafor,Lights,Indie,Northlight Records,2022-02-20,260,False,121,0.589
+TR00365,Daydream of Wildfire,Faded Harbor,Silver Vol. 1,Rock,Sidewalk Sounds,2016-01-03,242,False,135,0.95
+TR00366,Tides in Heartbeat,Odin Delacroix,Neon EP,Electronic,Kestrel Audio,2020-06-17,151,False,124,0.943
+TR00367,Silver of Paper,Sana Marsh,Afterglow Tapes,Hip-Hop,Sidewalk Sounds,2020-02-23,151,False,99,0.806
+TR00368,Window on Skyline,Theo Ito,Dreams EP,R&B,Independent,2024-06-14,202,False,70,0.583
+TR00369,Thunder Tides,Saint Lanterns,Summer EP,Pop,Kestrel Audio,2023-06-23,232,False,127,0.561
+TR00370,Midnight Tides,Saint Wolves,Static Vol. 2,Hip-Hop,Independent,2020-01-07,179,True,84,0.806
+TR00371,Afterglow Runaway,Copper Rivers,Highway Vol. 2,r&b,Kestrel Audio,2025-09-17,223,False,78,0.669
+TR00372,Highway in Skyline,Mira Quinn,Afterglow Vol. 1,Indie,Northlight Records,2021-09-27,209,False,90,0.498
+TR00373,Skyline Thunder,Nova Vale,Thunder Tapes,Pop,Independent,2022-04-21,232,False,124,0.883
+TR00374,Gravity under Neon,Yuki Ito,Silver Sessions,Hip-Hop,Bluebird Music,2022-02-27,237,True,81,0.748
+TR00375,Velocity on Daydream,Broken Atlas,Cherry Sessions,R&B,Northlight Records,2024-11-17,244,False,74,0.595
+TR00376,Afterglow,Pale Satellites,Daydream Tapes,Pop,Kestrel Audio,2025-10-26,128,False,100,0.563
+TR00377,Velocity Dreams,THE GLASS SIGNAL,Wildfire,Latin,Kestrel Audio,2018-02-26,210,False,108,0.683
+TR00378,Heartbeat after Skyline,Milo Ito,Heartbeat,Rock,Independent,2022-08-12,213,False,128,0.704
+TR00379,Midnight ,Zara Lindqvist,Satellite,Pop,Independent,2017-07-30,157,True,128,0.754
+TR00380,Thunder of Ocean ,Copper Owls,Dreams Vol. 1,Hip-Hop,Sidewalk Sounds,2025-05-02,250,True,96,0.671
+TR00381,Silver on Tides,The Wild Atlas,Lights Vol. 2,Rock,Northlight Records,2022-03-05,248,False,145,0.78
+TR00382,Paper Skyline,Neon Avenue,Ember EP,Pop,Sidewalk Sounds,2024-04-22,250,False,97,0.733
+TR00383,Summer Lights,Lunar Gardens,Horizon EP,Pop,Northlight Records,2023-06-16,220,False,102,0.742
+TR00384,Window Polaroid,  neon avenue ,Satellite Vol. 2,Pop,Sidewalk Sounds,2024-05-15,277,False,123,0.784
+TR00385,Thunder on Midnight,Cass Solis,Afterglow,Hip-Hop,Kestrel Audio,2016-06-25,202,True,80,0.722
+TR00386,Ocean Fever,Rafa Marsh,Fever Vol. 1,Electronic,Sidewalk Sounds,2025-08-06,221,False,118,0.69
+TR00387,Echoes on Static,Theo Lindqvist,Silver Tapes,Hip-Hop,Independent,2024-12-14,136,True,88,0.577
+TR00388,Thunder Paper,The Lunar Ghosts,Summer,Electronic,Bluebird Music,2024-07-04,245,True,124,0.683
+TR00389,Window of Bloom,Golden Lanterns,Neon Vol. 1,Hip-Hop,Independent,2019-06-09,260,False,80,0.631
+TR00390,Thunder Afterglow,The Northern Atlas,Lights EP,Electronic,Independent,2021-09-20,215,False,120,0.908
+TR00391,Gravity after Runaway,Velvet Echo,Gravity Sessions,Rock,Sidewalk Sounds,2022-02-15,246,False,143,0.733
+TR00392,Static in Neon, Remy Kenji,Satellite,Electronic,Independent,2022-08-16,186,False,122,0.94
+TR00393,Wildfire,The Paper Signal,Bloom Tapes,Rock,Bluebird Music,2025-04-08,186,False,138,0.715
+TR00394,Rain Thunder,Ari Lindqvist,Daydream Vol. 2,Hip-Hop,Northlight Records,2018-07-09,174,True,100,0.745
+TR00395,Ember and Window,The Saint Signal,Gravity Sessions,Hip-Hop,Sidewalk Sounds,2022-01-06,113,True,87,0.773
+TR00396,Horizon Midnight,The Copper Motel,Static EP,Pop,Kestrel Audio,2019-12-07,226,False,108,0.552
+TR00397,Fever Rain,Nova Quinn,Satellite EP,Electronic,Northlight Records,2023-04-10,276,False,129,0.908
+TR00398,Shadows under Runaway,Zara Wren,Heartbeat EP,Electronic,Kestrel Audio,2016-06-14,173,False,124,0.74
+TR00399,Midnight,Lucky Owls,Afterglow EP,Pop,Northlight Records,2025-06-29,231,True,96,0.897
+TR00400,Fever,Yuki Quinn,Highway Sessions,Hip-Hop,Bluebird Music,2016-12-24,205,False,80,0.728
+TR00401,Gold Wildfire,Indigo Ghosts,Gold Sessions,  latin ,Independent,2025-06-16,213,False,110,0.743
+TR00402,Satellite of Afterglow,Theo Okafor,Neon Sessions,Latin,Sidewalk Sounds,2019-02-28,150,False,107,0.617
+TR00403,Gravity on Window,Saint Wolves,Highway EP,Hip-Hop,Independent,2017-01-17,169,True,96,0.648
+TR00404,Fever Satellite,Remy Wren,Polaroid,Indie,Kestrel Audio,2019-04-13,156,False,101,0.497
+TR00405,Horizon,Yuki Quinn,Lights Vol. 1,Hip-Hop,Bluebird Music,2022-05-15,191,True,80,0.705
+TR00406,Heartbeat ,Golden Motel,Fever Sessions,Electronic,Sidewalk Sounds,2021-10-03,239,False,128,0.807
+TR00407,Wildfire,Static Echo,Highway Vol. 1,Rock,Independent,2022-03-08,267,False,100,0.824
+TR00408,Wildfire after Window,Glass Comets,Skyline Sessions,R&B,Northlight Records,2023-12-05,143,True,66,0.544
+TR00409,Skyline,Sana Delacroix,Velocity Tapes,Electronic,Independent,2021-10-13,211,False,131,0.833
+TR00410,Horizon,Crimson Arcade,Paper Vol. 2,Electronic,Kestrel Audio,2019-10-29,235,False,127,0.941
+TR00411,Silver Gold,Lunar Kites,Velocity Tapes,R&B,Sidewalk Sounds,2017-12-30,198,False,73,0.648
+TR00412, Neon in Window,Northern Orchard,Skyline Vol. 1,Indie,Bluebird Music,2018-04-17,216,False,101,0.529
+TR00413,Bloom for Daydream,The Crimson Machines,Static Tapes,Indie,Sidewalk Sounds,2025-10-27,210,False,115,0.487
+TR00414,Shadows,Elio Ito,Velocity Vol. 1,Electronic,Independent,2023-01-22,231,False,121,0.843
+TR00415,Thunder and Tides,Milo Moreau,Afterglow Tapes,Rock,Northlight Records,2021-12-27,203,False,118,0.895
+TR00416,Highway,The Northern Atlas,Fever EP,Electronic,Independent,2017-11-17,220,False,123,0.733
+TR00417,Satellite Shadows,The Velvet Atlas,Daydream Vol. 1,Electronic,Sidewalk Sounds,2020-02-12,234,True,128,0.819
+TR00418,Dreams Polaroid,Midnight Arcade,Runaway,Electronic,Independent,2017-10-21,144,False,123,0.911
+TR00419,Dreams on Afterglow,The Lunar Ghosts,Horizon,Pop,Bluebird Music,2022-07-25,277,False,116,0.629
+TR00420,Horizon and Summer,The Lucky Harbor,Lights EP,Pop,Independent,2022-06-11,209,False,120,0.893
+TR00421,Highway Wildfire,Pale Ghosts,Ocean Tapes,Rock,Northlight Records,2020-08-02,245,True,144,0.811
+TR00422,Neon Runaway,Faded Kites,Echoes Vol. 1,R&B,Kestrel Audio,2022-01-28,235,False,72,0.395
+TR00423,Dreams,Lunar Owls,Polaroid Tapes,Hip-Hop,Kestrel Audio,2019-02-26,129,False,96,0.765
+TR00424,Daydream for Gold,Zara Wren,Runaway Vol. 1,Electronic,Kestrel Audio,2025-05-17,147,False,129,0.68
+TR00425,Horizon,Lior Lindqvist,Thunder Tapes,Indie ,Sidewalk Sounds,2024-06-28,228,False,114,0.764
+TR00426,Gold,Lunar Saints,Velocity,Pop,Independent,2025-07-04,255,False,108,0.868
+TR00427,Highway Echoes,Crimson Orchard,Static Vol. 1,Latin,Bluebird Music,2021-09-04,261,False,104,0.722
+TR00428,Echoes,Crimson Atlas,Neon Sessions,Electronic ,Independent,2018-10-30,214,False,121,0.885
+TR00429,Summer Highway,Juno Delacroix,Paper Sessions,  electronic ,Northlight Records,2019-08-15,202,False,125,0.768
+TR00430,Highway,Static Orchard,Gravity Sessions,Jazz,Northlight Records,2023-06-01,199,False,129,0.271
+TR00431,Highway,Broken Kites,Paper Sessions,  pop ,Bluebird Music,2024-06-20,188,False,130,0.769
+TR00432,Midnight in Highway,Midnight Arcade,Echoes Sessions,Electronic,Independent,2019-06-29,214,False,125,0.723
+TR00433,Dreams Thunder,Saint Wolves,Paper EP,Hip-Hop,Independent,2022-11-10,257,False,92,0.753
+TR00434,Polaroid Neon,Theo Ito,Afterglow Vol. 1,R&B,Independent,2017-06-10,191,False,79,0.526
+TR00435,Ocean Heartbeat,Milo Moreau,Lights Vol. 1,Rock,Northlight Records,2021-09-26,208,False,138,0.946
+TR00436,Static Thunder,Electric Parade,Midnight,Electronic,Kestrel Audio,2023-09-26,215,False,121,0.718
+TR00437,Rain on Gravity,The Wild Orchard,Heartbeat,Rock,Northlight Records,2021-11-04,299,False,111,0.807
+TR00438,Fever Gold,The Faded Motel,Velocity Vol. 2,Electronic,Northlight Records,2020-08-08,200,False,128,0.716
+TR00439,Window Paper,Yuki Lindqvist,Silver Tapes,Rock,Independent,2017-03-02,235,True,124,0.75
+TR00440,Window Runaway,Paper Lanterns,Polaroid Sessions,Hip-Hop,Kestrel Audio,2017-09-12,140,True,95,0.609
+TR00441,  skyline window ,Milo Castell,Neon Vol. 1,Pop,Sidewalk Sounds,2017-05-28,298,False,105,0.618
+TR00442,Tides under Skyline,Velvet Machines,Gold Tapes,Rock,Independent,2019-04-01,122,False,123,0.821
+TR00443,Runaway Lights,Sana Marsh,Paper Sessions,Hip-Hop,Sidewalk Sounds,2016-07-27,218,False,92,0.669
+TR00444,Silver Paper,Odin Marsh,Window Vol. 2,Pop,Kestrel Audio,2020-08-12,216,False,121,0.813
+TR00445,Bloom,The Paper Harbor,Horizon Sessions,JAZZ,Sidewalk Sounds,2025-02-11,278,True,84,0.471
+TR00446,Rain and Rain,Juno Moreau,Ember Vol. 1,Pop,Sidewalk Sounds,2021-12-17,199,False,108,0.615
+TR00447,Highway after Paper,Theo Quinn,Bloom Sessions,Rock,Kestrel Audio,2022-08-09,175,False,143,0.866
+TR00448,Bloom on Polaroid,Lunar Gardens,Skyline,Pop,Northlight Records,2020-03-24,249,False,115,0.836
+TR00449,Highway Gravity,Lucky Echo,Summer Vol. 2,Electronic,Sidewalk Sounds,2022-06-12,240,False,130,0.919
+TR00450,Thunder under Fever,Sana Solis,Summer,R&B,Northlight Records,2020-05-22,239,False,67,0.689
+TR00451, Ocean and Silver,Golden Echo,Highway,Latin,Kestrel Audio,2016-08-14,164,False,106,0.88
+TR00452,Ocean and Runaway,Atomic Ghosts,Polaroid,Electronic,Kestrel Audio,2022-09-15,241,False,121,0.72
+TR00453,Summer in Echoes,Cass Solis,Polaroid,R&B,Kestrel Audio,2021-02-10,220,False,96,0.382
+TR00454,Neon,Wild Gardens,Silver Tapes,Jazz,Bluebird Music,2019-09-21,220,False,87,0.302
+TR00455,Ember Skyline,  remy wren ,Gravity EP,Indie,Kestrel Audio,2019-09-27,250,False,117,0.528
+TR00456,Midnight of Daydream,The Paper Harbor,Lights EP,Jazz,Sidewalk Sounds,2024-11-19,223,False,111,0.438
+TR00457,Static,The Golden Avenue,Ember EP,Pop,Kestrel Audio,2016-04-12,267,False,108,0.723
+TR00458,Dreams Midnight, Zara Lindqvist,Tides,Pop,Independent,2021-12-29,203,False,105,0.897
+TR00459,Daydream,Solar Gardens,Velocity,Rock,Kestrel Audio,2020-10-29,260,False,106,0.646
+TR00460,Horizon,The Paper Tigers,Afterglow,Electronic,Sidewalk Sounds,2022-06-17,176,False,132,0.698
+TR00461,Highway Lights,The Glass Ghosts,Paper Sessions,Pop,Sidewalk Sounds,2025-11-26,294,False,98,0.591
+TR00462,Daydream Gold,Milo Quinn,Horizon,Pop,Northlight Records,2018-07-10,266,False,106,0.778
+TR00463,Runaway after Window,The Paper Harbor,Gravity Sessions,JAZZ,Sidewalk Sounds,2019-11-19,220,False,138,0.378
+TR00464,Rain,The Golden Arcade,Horizon Vol. 2,Latin,Northlight Records,2025-03-20,218,False,100,0.62
+TR00465,Ember after Dreams,Northern Signal,Rain Sessions,Latin,Bluebird Music,2017-04-14,137,False,94,0.784
+TR00466,Ocean,Indigo Satellites,Paper Vol. 1,Electronic,Sidewalk Sounds,2017-11-24,180,False,128,0.65
+TR00467,Tides under Echoes,Sana Solis,Dreams,R&B,Northlight Records,2024-12-26,265,False,77,0.4
+TR00468,Cherry and Satellite,Electric Parade,Shadows EP,Electronic,Kestrel Audio,2017-11-01,248,False,132,0.704
+TR00469,Lights,Silent Tides,Fever,Rock ,Northlight Records,2020-12-24,164,False,138,0.657
+TR00470,Gold Neon,The Northern Atlas,Thunder Sessions,Electronic,Independent,2016-05-01,247,False,119,0.77
+TR00471,Gravity Highway,The Wild Atlas,Highway Sessions, Rock,Northlight Records,2025-01-22,234,False,131,0.633
+TR00472,Highway Heartbeat,Juno Ito,Rain EP,R&B,Sidewalk Sounds,2025-02-02,262,False,99,0.543
+TR00473,Lights Satellite,Remy Wren,Heartbeat,Indie,Kestrel Audio,2021-01-01,180,False,133,0.643
+TR00474,Velocity,Zara Quinn,Horizon,Electronic,Sidewalk Sounds,2021-06-08,175,False,122,0.784
+TR00475,Ocean in Heartbeat,Cass Hart,Gravity Vol. 1,Hip-Hop,Independent,2018-06-23,163,True,95,0.705
+TR00476,Gravity,Saint Wolves,Gold,Hip-Hop ,Independent,2024-12-19,121,False,96,0.755
+TR00477,Midnight,Elio Okafor,Cherry Sessions,Rock,Bluebird Music,2022-07-04,170,False,107,0.718
+TR00478,Velocity,The Velvet Atlas,Gravity,Electronic,Sidewalk Sounds,2021-08-12,223,False,124,0.722
+TR00479,Tides of Cherry,Atomic Kites,Cherry Sessions,Electronic,Independent,2020-08-27,289,False,123,0.653
+TR00480,Thunder,Odin Wren,Shadows Tapes,Electronic,Sidewalk Sounds,2022-04-04,207,False,123,0.749
+TR00481,Afterglow Afterglow,The Saint Saints,Gravity EP,Hip-Hop,Kestrel Audio,2019-02-19,251,True,89,0.562
+TR00482,Fever Polaroid,Theo Quinn,Tides,Jazz,Kestrel Audio,2018-07-08,163,False,100,0.463
+TR00483,Window in Ember,The Faded Motel,Gravity,R&B,Northlight Records,2020-02-22,210,False,65,0.502
+TR00484,Lights Rain,The Lucky Harbor,Gold,Pop,Independent,2024-09-26,265,False,107,0.716
+TR00485,Fever after Lights,The Faded Satellites,Bloom Tapes,Electronic,Independent,2023-07-28,243,False,119,0.935
+TR00486,midnight,The Atomic Harbor,Silver,Hip-Hop,Bluebird Music,2018-04-14,186,True,83,0.631
+TR00487,Heartbeat Rain,Milo Castell,Dreams EP,Pop,Sidewalk Sounds,2020-05-24,118,True,106,0.638
+TR00488,Satellite and Skyline,Crimson Arcade,Skyline Tapes,ELECTRONIC,Kestrel Audio,2017-05-25,220,False,121,0.843
+TR00489,Fever,Atomic Motel,Neon Vol. 2,Electronic,Sidewalk Sounds,2022-11-23,180,False,130,0.717
+TR00490,Shadows after Cherry,Esme Vale,Neon Vol. 1,Electronic,Northlight Records,2025-03-22,181,False,132,0.964
+TR00491,velocity,Juno Delacroix,Fever,Electronic,Northlight Records,2016-03-22,223,False,126,0.971
+TR00492,Daydream,Lunar Machines,Paper Vol. 2,Pop,Northlight Records,2023-12-18,162,False,95,0.858
+TR00493,Horizon after Midnight,The Atomic Tigers,Paper Tapes,R&B,Sidewalk Sounds,2022-09-01,233,True,74,0.68
+TR00494,Gold Dreams,The Wild Orchard,Skyline EP,Rock,Northlight Records,2020-02-08,213,True,145,0.909
+TR00495,Heartbeat Gravity,Theo Okafor,Rain EP,Latin,Sidewalk Sounds,2020-11-12,253,False,108,0.634
+TR00496,Dreams,Sana Quinn,Dreams Vol. 2,Electronic,Kestrel Audio,2020-12-27,196,False,131,0.898
+TR00497,Polaroid Ocean,The Faded Motel,Fever Vol. 2,Electronic,Northlight Records,2022-01-10,140,False,118,0.752
+TR00498,Runaway under Daydream,Elio Castell,Highway Vol. 1,Pop,Independent,2023-11-14,208,False,102,0.839
+TR00499,Ocean Bloom,Atomic Motel,Gravity Sessions,Electronic,Sidewalk Sounds,2023-11-07,133,False,119,0.717
+TR00500,Wildfire Polaroid,Neon Arcade,Bloom,Rock,Independent,2016-03-29,185,False,101,0.889
+TR00501,Lights,Odin Castell,Silver Vol. 1,Rock,Northlight Records,2021-06-17,240,False,143,0.735
+TR00502,Velocity Cherry,Crimson Arcade,Ocean Sessions,Electronic,Kestrel Audio,2019-12-17,251,False,120,0.791
+TR00503,Horizon,Milo Ito,Bloom Vol. 1,Rock,Independent,2022-11-02,156,False,145,0.88
+TR00504,Polaroid,Neon Arcade,Bloom Tapes,Rock,Independent,2019-03-18,125,True,108,0.664
+TR00505,Thunder for Wildfire,Milo Ito,Window Vol. 1,Rock,Independent,2024-09-08,157,False,134,0.887
+TR00506,Midnight under Ocean,Milo Ito,Skyline Vol. 2,Rock,Independent,2023-10-23,189,False,108,0.922
+TR00507,Satellite,The Velvet Atlas,Thunder Tapes,Electronic,Sidewalk Sounds,2017-10-26,211,False,119,0.967
+TR00508,Skyline,Atomic Comets,Neon Vol. 1,Indie,Northlight Records,2017-06-24,232,False,100,0.412
+TR00509,Thunder in Rain,Cass Brandt,Horizon Vol. 1,Hip-Hop,Kestrel Audio,2018-02-01,174,False,80,0.636
+TR00510,Runaway for Shadows,The Static Tides,Paper EP, Electronic,Bluebird Music,2025-03-09,224,False,126,0.775
+TR00511,Neon,Lunar Saints,Daydream Vol. 1,Pop ,Independent,2020-06-28,241,False,107,0.644
+TR00512,Gold Velocity,The Neon Signal,Gravity EP,Pop,Northlight Records,2021-08-17,267,False,107,0.773
+TR00513,Polaroid of Heartbeat,Zara Lindqvist,Cherry EP,Pop,Independent,2024-01-09,250,False,120,0.804
+TR00514,Lights Summer,The Glass Signal,Static EP,Latin,Kestrel Audio,2017-06-05,192,False,104,0.625
+TR00515,Paper Wildfire,Solar Gardens,Skyline Vol. 2,Rock,Kestrel Audio,2020-09-27,231,False,149,0.839
+TR00516,Ocean,The Wild Atlas,Velocity Tapes,Rock,Northlight Records,2022-02-05,171,True,136,0.727
+TR00517,POLAROID SHADOWS,The Midnight Signal,Ember Vol. 2,Hip-Hop,Bluebird Music,2022-06-05,167,True,93,0.807
+TR00518,Thunder Afterglow,Yuki Moreau,Static Vol. 2,Pop,Kestrel Audio,2025-11-29,207,False,98,0.809
+TR00519,Velocity,Ari Lindqvist,Midnight Vol. 1,Hip-Hop,Northlight Records,2023-03-09,246,True,94,0.743
+TR00520,Daydream after Silver,Cass Okafor,Wildfire Vol. 2,indie,Northlight Records,2020-06-11,162,False,134,0.697
+TR00521,Lights,Pale Satellites,Window Sessions,Pop,Kestrel Audio,2023-08-26,239,False,125,0.625
+TR00522,Lights Neon,Indigo Ghosts,Afterglow Vol. 1,Latin,Independent,2016-01-06,190,False,98,0.659
+TR00523,Thunder Polaroid,Kai Adeyemi,Silver EP,R&B,Bluebird Music,2022-03-14,249,False,100,0.624
+TR00524,Echoes under Echoes,Silent Harbor,Tides EP,Hip-Hop,Independent,2024-05-31,177,True,93,0.629
+TR00525,Fever Thunder,Remy Adeyemi,Window Tapes,R&B,Sidewalk Sounds,2025-09-07,147,False,65,0.48
+TR00526,Ember,Kai Lindqvist,Thunder Vol. 1,Pop,Sidewalk Sounds,2018-11-21,285,False,129,0.699
+TR00527,Skyline in Paper,Wild Arcade,Silver, Hip-Hop,Bluebird Music,2016-08-09,193,False,83,0.849
+TR00528,Thunder of Tides,Sana Moreau,Highway,Hip-Hop,Bluebird Music,2017-11-22,259,True,98,0.792
+TR00529,Window,Faded Kites,Cherry Vol. 1,R&B,Kestrel Audio,2024-05-07,141,False,90,0.353
+TR00530,Shadows,Juno Ito,Gold Sessions,R&B,Sidewalk Sounds,2025-02-28,243,False,91,0.361
+TR00531,  paper silver ,The Glass Signal,Daydream Sessions,Latin,Kestrel Audio,2024-07-16,221,False,110,0.725
+TR00532,Midnight Highway,Leila Ito,Daydream,Indie,Kestrel Audio,2022-09-04,155,False,125,0.464
+TR00533,Lights Summer,Atomic Comets,Window Sessions,Indie,Northlight Records,2023-02-13,203,False,130,0.711
+TR00534,Gold Window,Glass Motel,Ocean Tapes,R&B,Sidewalk Sounds,2020-12-01,183,False,71,0.389
+TR00535,Skyline Dreams,Esme Delacroix,Thunder Sessions,Indie,Independent,2023-10-04,149,False,116,0.55
+TR00536,Static Ember,Ari Okafor,Gravity Tapes,Jazz,Kestrel Audio,2017-02-12,209,False,96,0.524
+TR00537,Ember,Elio Delacroix,Satellite EP,Pop,Northlight Records,2023-01-25,201,True,130,0.778
+TR00538,Fever,Milo Quinn,Daydream Sessions,Pop,Northlight Records,2020-11-06,231,False,114,0.608
+TR00539,Bloom after Echoes,Milo Quinn,Fever Vol. 2,Pop,Northlight Records,2019-03-10,153,False,123,0.609
+TR00540,Cherry Daydream,Remy Kenji,Silver Tapes,Electronic,Independent,2020-05-20,273,False,119,0.721
+TR00541,Gravity Wildfire, Kai Rosen,Midnight Vol. 2,Electronic,Sidewalk Sounds,2020-05-24,234,False,121,0.684
+TR00542,Neon,Theo Ito,Silver EP,R&B ,Independent,2016-05-08,218,False,77,0.419
+TR00543,Ember on Paper,Zara Wren,Summer EP,Electronic,Kestrel Audio,2021-05-08,274,False,118,0.951
+TR00544,Static,Midnight Mirrors,Highway Vol. 1,R&B,Bluebird Music,2018-09-25,212,False,82,0.461
+TR00545,Heartbeat on Horizon,The Neon Satellites,Ember EP,Pop,Bluebird Music,2016-10-24,222,False,95,0.599
+TR00546,Skyline after Gravity,Cass Okafor,Ember Sessions,INDIE,Northlight Records,2023-07-09,197,False,94,0.505
+TR00547,Satellite for Runaway,Lunar Kites,Thunder,Electronic,Sidewalk Sounds,2022-05-05,185,False,127,0.808
+TR00548,Ocean and Velocity,The Midnight Signal,Dreams,Hip-Hop,Bluebird Music,2021-04-14,211,True,95,0.568
+TR00549,Echoes Horizon,Copper Rivers,Highway Tapes,Electronic,Kestrel Audio,2018-05-06,212,False,131,0.855
+TR00550,Horizon after Highway,Cass Brandt,Gold Sessions,Hip-Hop,Kestrel Audio,2024-04-22,242,False,85,0.63
+TR00551,Ocean Cherry,Lior Rosen,Silver Vol. 2,Hip-Hop,Sidewalk Sounds,2018-05-16,183,True,81,0.745
+TR00552,Bloom for Tides,Kai Adeyemi,Gold Sessions,R&B,Bluebird Music,2023-06-11,242,False,68,0.663
+TR00553,Daydream Daydream,Pale Gardens,Bloom Vol. 1,Rock,Sidewalk Sounds,2016-03-30,224,False,118,0.847
+TR00554,Paper and Neon,The Velvet Orchard,Lights Sessions,Pop,Bluebird Music,2018-11-24,272,False,122,0.667
+TR00555,Gravity for Cherry,Cass Brandt,Polaroid Sessions,Rock,Kestrel Audio,2021-03-24,212,False,118,0.892
+TR00556,Horizon Wildfire,Elio Castell,Shadows,Pop,Independent,2025-07-12,207,False,118,0.711
+TR00557,Polaroid of Bloom ,Lior Hart,Lights Vol. 1,Electronic,Northlight Records,2024-01-22,241,False,125,0.66
+TR00558,Ocean Fever,Milo Quinn,Afterglow Vol. 2,Hip-Hop,Northlight Records,2020-12-06,158,True,91,0.816
+TR00559,Static Wildfire,Zara Wren,Cherry EP,Electronic,Kestrel Audio,2018-11-25,208,False,120,0.804
+TR00560,Velocity Gravity,Kai Castell,Ember Sessions,Electronic,Independent,2017-05-08,208,False,118,0.792
+TR00561,Lights,Juno Ito,Silver Vol. 2,R&B,Sidewalk Sounds,2021-10-18,233,True,87,0.437
+TR00562,Shadows,Midnight Mirrors,Echoes Vol. 2,Rock,Bluebird Music,2019-02-11,188,False,149,0.67
+TR00563,Runaway Rain,Kai Castell,Highway Tapes,Electronic ,Independent,2025-03-23,144,False,128,0.885
+TR00564,Summer for Summer,Milo Ito,Horizon Tapes,Hip-Hop,Independent,2025-09-21,194,False,91,0.588
+TR00565,Daydream,Kai Adeyemi,Runaway Sessions,R&B,Bluebird Music,2018-10-24,232,False,71,0.467
+TR00566,Heartbeat Ember,Northern Owls,Dreams Vol. 2,Electronic,Bluebird Music,2023-05-29,221,False,129,0.969
+TR00567,Gravity after Tides,Sana Castell,Gravity Tapes,Indie,Independent,2023-04-01,188,True,103,0.441
+TR00568,Horizon,Lunar Owls,Shadows Vol. 2,Hip-Hop,Kestrel Audio,2024-08-28,192,False,99,0.587
+TR00569,Polaroid Velocity,The Atomic Harbor,Tides EP,Hip-Hop,Bluebird Music,2017-05-26,185,False,83,0.689
+TR00570,Window Gravity,Juno Ito,Afterglow Sessions,R&B,Sidewalk Sounds,2016-09-15,170,False,87,0.687
+TR00571,Cherry,Juno Delacroix,Cherry,Electronic,Northlight Records,2024-08-03,157,False,120,0.766
+TR00572,Bloom,The Crimson Machines,Neon,Indie,Sidewalk Sounds,2019-08-02,197,False,120,0.642
+TR00573,Shadows in Echoes,Nova Wren,Daydream Sessions,R&B,Independent,2017-06-12,280,False,71,0.583
+TR00574,Gold Highway,Leila Ito,Neon Sessions,Pop,Kestrel Audio,2025-03-06,226,False,102,0.563
+TR00575,Summer in Echoes,Lunar Gardens,Fever Tapes,Pop,Northlight Records,2022-07-05,204,False,107,0.81
+TR00576,Summer Highway,The Northern Echo,Skyline Vol. 1,Latin,Independent,2024-01-06,247,False,92,0.709
+TR00577,Polaroid Cherry,Esme Vale ,Neon Vol. 1,Pop,Northlight Records,2024-05-21,170,True,100,0.595
+TR00578,Wildfire Summer,Nova Moreau,Window,Pop,Kestrel Audio,2024-09-14,222,False,105,0.889
+TR00579,Horizon,The Velvet Orchard,Ember Vol. 2,Pop,Bluebird Music,2016-03-06,117,False,96,0.561
+TR00580,Dreams Wildfire,Theo Lindqvist,Tides Sessions,Rock,Independent,2024-08-29,221,False,136,0.917
+TR00581,Thunder,Atomic Kites,Polaroid Tapes,Electronic,Independent,2023-02-05,203,True,126,0.724
+TR00582,Midnight,The Neon Tigers,Window,  r&b ,Kestrel Audio,2021-10-20,216,False,66,0.543
+TR00583,Afterglow Ember,Milo Moreau,Wildfire Vol. 1,Jazz,Northlight Records,2021-10-30,230,True,80,0.279
+TR00584,Gold Heartbeat,Zara Wren,Velocity Sessions,Electronic,Kestrel Audio,2021-12-23,190,False,127,0.866
+TR00585,Ember under Neon,Saint Lanterns,Tides,Pop,Kestrel Audio,2024-07-29,201,False,109,0.705
+TR00586,Gold,Paper Lanterns,Highway Sessions,Hip-Hop,Kestrel Audio,2016-03-05,167,True,93,0.762
+TR00587,Midnight Horizon,Faded Kites,Lights Sessions,R&B,Kestrel Audio,2019-10-29,266,False,94,0.684
+TR00588,Heartbeat,Kai Brandt,Summer Vol. 1,Latin,Northlight Records,2018-06-13,196,False,91,0.672
+TR00589,Static for Cherry,Pale Gardens,Shadows Vol. 2,Latin,Sidewalk Sounds,2024-12-10,206,False,109,0.739
+TR00590,Highway Window,The Glass Ghosts,Runaway Vol. 1,Latin,Sidewalk Sounds,2018-01-02,214,False,108,0.846
+TR00591,Daydream Static,Juno Delacroix,Shadows,Electronic,Northlight Records,2016-08-10,225,False,127,0.868
+TR00592,Cherry Polaroid,Ari Lindqvist,Heartbeat Vol. 2,Hip-Hop ,Northlight Records,2019-06-03,154,False,88,0.819
+TR00593,Bloom Shadows,Mira Quinn,Heartbeat Tapes,Pop,Northlight Records,2022-05-10,213,False,123,0.753
+TR00594,Cherry,Solar Gardens,Cherry Sessions,Rock,Kestrel Audio,2021-05-15,212,True,128,0.64
+TR00595,Thunder,Rafa Quinn,Lights Sessions,Indie,Northlight Records,2020-10-29,172,False,116,0.759
+TR00596,Highway for Dreams,Elio Delacroix,Cherry Tapes,HIP-HOP,Northlight Records,2018-04-21,267,True,98,0.56
+TR00597,Neon Midnight,Zara Wren,Thunder Vol. 2,Electronic,Kestrel Audio,2025-10-07,196,False,118,0.85
+TR00598,Velocity Gold,Leila Brandt,Midnight Vol. 1,Latin,Bluebird Music,2025-01-05,127,False,93,0.822
+TR00599,Neon Skyline,Midnight Saints,Thunder Tapes,Latin,Sidewalk Sounds,2018-12-20,137,False,107,0.678
+TR00600,Ember Ocean,The Paper Harbor,Tides,Jazz,Sidewalk Sounds,2022-05-04,173,False,92,0.515
+TR00601,Highway,Paper Satellites,Summer,R&B,Sidewalk Sounds,2019-03-01,212,False,98,0.672
+TR00602,Velocity of Wildfire,Midnight Mirrors,Highway,Latin,Bluebird Music,2017-02-01,218,True,101,0.904
+TR00603,Polaroid under Satellite,The Glass Signal,Ocean Tapes,Latin,Kestrel Audio,2025-08-26,247,False,110,0.745
+TR00604,Highway Midnight,The Faded Motel,Silver EP,Electronic,Northlight Records,2017-09-04,172,False,123,0.9
+TR00605,Echoes,Juno Delacroix,Velocity EP,Electronic,Northlight Records,2022-09-03,176,False,132,0.736
+TR00606,Highway Dreams,Golden Echo,Summer Vol. 2,Pop,Kestrel Audio,2022-02-09,207,False,129,0.738
+TR00607,Velocity Silver,The Solar Rivers,Velocity Sessions,Electronic,Kestrel Audio,2018-11-30,186,True,132,0.793
+TR00608,Neon,Cass Hart,Runaway,Hip-Hop,Independent,2020-11-27,117,False,82,0.762
+TR00609,Static Gravity,The Paper Harbor,Fever EP,Jazz,Sidewalk Sounds,2021-07-14,159,False,111,0.299
+TR00610,Thunder Shadows,Faded Kites,Cherry Vol. 1,R&B,Kestrel Audio,2021-05-15,213,False,76,0.657
+TR00611,Polaroid and Highway,  sana delacroix ,Thunder Vol. 1,Electronic,Independent,2024-10-21,178,True,125,0.966
+TR00612,Polaroid Tides,Midnight Arcade,Velocity EP,Electronic,Independent,2023-09-05,257,False,132,0.931
+TR00613,Thunder on Afterglow,Leila Ito,Bloom Vol. 1,Indie,Kestrel Audio,2023-05-23,200,False,109,0.579
+TR00614,Wildfire,Crimson Arcade,Window Sessions,Electronic,Kestrel Audio,2023-10-07,168,False,123,0.951
+TR00615,Skyline for Fever,Sana Quinn,Velocity Tapes,Indie,Kestrel Audio,2021-06-06,235,False,105,0.776
+TR00616,Midnight Gold,Elio Ito,Daydream Tapes,Electronic,Independent,2025-01-21,185,False,132,0.739
+TR00617,Lights Highway,Milo Adeyemi,Horizon EP,Hip-Hop,Kestrel Audio,2024-07-17,146,True,94,0.611
+TR00618,Ocean Midnight,Northern Orchard,Gold Vol. 1,Electronic,Bluebird Music,2016-02-14,234,True,125,0.89
+TR00619,Midnight Afterglow,Remy Adeyemi,Horizon EP,R&B,Sidewalk Sounds,2016-10-17,239,True,100,0.409
+TR00620,Polaroid Midnight,Hollow Satellites ,Horizon,Rock,Bluebird Music,2019-05-21,249,False,109,0.613
+TR00621,Dreams Tides,The Wild Atlas,Gold EP,Rock,Northlight Records,2016-09-09,160,False,147,0.947
+TR00622,EMBER PAPER,The Hollow Ghosts,Static Vol. 1,R&B,Bluebird Music,2024-04-26,216,False,98,0.521
+TR00623,Silver Velocity,Midnight Mirrors,Echoes Vol. 2,R&B,Bluebird Music,2024-10-04,244,False,83,0.533
+TR00624,Shadows on Runaway,The Copper Wolves,Paper Vol. 2,Hip-Hop,Bluebird Music,2022-06-26,172,False,95,0.553
+TR00625,Horizon,Broken Lanterns,Runaway EP,R&B,Independent,2022-12-13,251,False,69,0.473
+TR00626,Bloom,Sana Castell,Horizon EP,  indie ,Independent,2025-03-12,236,False,115,0.774
+TR00627,Highway under Dreams,Faded Kites,Satellite Vol. 2,R&B,Kestrel Audio,2022-11-08,146,False,82,0.688
+TR00628,Gravity Midnight,Velvet Echo,Lights Tapes,Pop,Sidewalk Sounds,2024-05-30,169,False,95,0.663
+TR00629,Ember Gold,Silent Comets,Polaroid EP,Hip-Hop,Sidewalk Sounds,2019-09-05,186,False,99,0.803
+TR00630,Tides under Shadows,The Static Tides,Cherry Tapes,Electronic,Bluebird Music,2019-02-13,249,True,123,0.932
+TR00631,Fever on Skyline,Milo Ito,Fever Vol. 1,Rock,Independent,2024-01-11,188,False,121,0.633
+TR00632,Static under Bloom,Wild Arcade,Shadows EP,Hip-Hop,Bluebird Music,2016-03-15,225,False,98,0.797
+TR00633,Highway,The Wild Orchard,Rain Tapes,Rock,Northlight Records,2022-04-14,270,True,128,0.823
+TR00634,Echoes,Ari Wren,Gravity,Pop,Sidewalk Sounds,2025-01-10,242,False,98,0.573
+TR00635,Afterglow Static,The Faded Satellites,Thunder Tapes,Electronic,Independent,2018-05-02,154,False,122,0.74
+TR00636,Runaway of Ember,Rafa Moreau,Summer Tapes,Pop,Kestrel Audio,2020-06-10,147,False,108,0.773
+TR00637,Fever Satellite,Yuki Ito,Rain EP,Hip-Hop,Bluebird Music,2020-10-13,227,True,86,0.632
+TR00638,Skyline Cherry,Cass Vale,Paper Sessions,R&B,Sidewalk Sounds,2016-12-04,231,False,89,0.404
+TR00639,Wildfire Bloom,Solar Satellites,Dreams Vol. 1,Hip-Hop,Bluebird Music,2024-09-21,198,False,100,0.606
+TR00640,Static Echoes,Lunar Gardens,Paper Vol. 1,Pop,Northlight Records,2023-11-30,295,False,116,0.777
+TR00641,Runaway Silver ,Esme Moreau,Shadows,Hip-Hop,Kestrel Audio,2021-04-09,179,False,89,0.562
+TR00642,Highway,Wild Motel,Daydream Vol. 2,Indie,Northlight Records,2025-08-14,230,True,122,0.467
+TR00643,Satellite in Wildfire,Static Orchard,Horizon Tapes,Jazz,Northlight Records,2022-12-27,219,False,80,0.431
+TR00644,Dreams Silver,kai lindqvist,Skyline Sessions,Pop,Sidewalk Sounds,2016-04-28,162,False,117,0.585
+TR00645,Window after Runaway,Glass Comets,Window Tapes,R&B,Northlight Records,2024-04-08,166,False,85,0.664
+TR00646,Neon Cherry,Milo Ito,Summer Tapes,Rock,Independent,2025-08-23,290,False,111,0.869
+TR00647,Daydream of Midnight,The Solar Rivers,Horizon Vol. 1,Electronic,Kestrel Audio,2021-08-19,237,False,120,0.744
+TR00648,Daydream Highway,Atomic Kites,Highway,Electronic,Independent,2016-04-22,226,False,130,0.916
+TR00649,Gravity on Daydream,Nova Wren,Shadows,  r&b ,Independent,2019-03-28,168,False,93,0.526
+TR00650,Ember,The Velvet Atlas,Window,Electronic,Sidewalk Sounds,2025-06-28,164,True,118,0.761
+TR00651,Runaway,Faded Harbor,Ember Vol. 1,Rock,Sidewalk Sounds,2023-07-22,192,False,123,0.688
+TR00652,Rain and Cherry,The Solar Harbor,Static Vol. 2,Indie,Northlight Records,2020-08-30,208,True,92,0.613
+TR00653,Lights Tides,Pale Ghosts,Gold,Rock,Northlight Records,2018-11-12,227,True,120,0.73
+TR00654,Ocean,Lunar Machines,Silver Vol. 1,Pop,Northlight Records,2020-08-13,158,True,111,0.803
+TR00655,Fever,Velvet Machines,Gold,Rock,Independent,2025-09-22,216,False,148,0.927
+TR00656,Static for Daydream,Esme Moreau,Dreams Sessions,Rock,Kestrel Audio,2019-06-09,168,False,142,0.645
+TR00657,Midnight Midnight,Zara Lindqvist,Velocity,Pop,Independent,2023-04-15,187,False,116,0.74
+TR00658,Afterglow Lights,Lior Kenji,Paper,Lo-Fi,Kestrel Audio,2024-08-03,132,False,82,0.16
+TR00659,Skyline Horizon,Lior Kenji,Runaway Sessions,Lo-Fi,Kestrel Audio,2016-06-09,234,False,88,0.279
+TR00660,Ember Highway,Wild Arcade,Velocity Tapes,Hip-Hop,Bluebird Music,2022-10-05,249,False,92,0.715
+TR00661,Skyline Highway,Theo Quinn,Echoes Vol. 2,Rock,Kestrel Audio,2016-11-25,166,False,131,0.865
+TR00662,Highway on Thunder ,Sana Quinn,Midnight Tapes,Hip-Hop,Kestrel Audio,2017-01-23,196,False,96,0.85
+TR00663,Gold Paper,Yuki Ito,Skyline Sessions,Hip-Hop,Bluebird Music,2022-12-25,201,False,97,0.703
+TR00664,Fever and Satellite,Golden Motel,Runaway Vol. 1,Electronic,Sidewalk Sounds,2024-07-30,122,False,127,0.796
+TR00665,Wildfire after Paper,Neon Saints,Gravity,Indie,Independent,2024-03-12,263,False,120,0.745
+TR00666,Ember under Summer,Indigo Wolves,Velocity Vol. 1,Hip-Hop,Kestrel Audio,2024-03-02,217,False,81,0.659
+TR00667,Ember of Lights,Sana Moreau ,Ember,Hip-Hop,Bluebird Music,2025-08-16,225,True,87,0.789
+TR00668,Tides Gold,Sana Marsh,Afterglow EP,Hip-Hop,Sidewalk Sounds,2016-04-10,241,False,88,0.72
+TR00669,Midnight Skyline,Elio Castell,Paper Vol. 2,Pop,Independent,2024-11-10,174,False,113,0.604
+TR00670,Shadows,Saint Lanterns,Horizon Tapes,Pop,Kestrel Audio,2021-08-18,171,False,111,0.677
+TR00671,Paper and Lights,Odin Marsh,Skyline Vol. 1,Pop,Kestrel Audio,2018-02-18,235,False,128,0.719
+TR00672,Midnight Horizon,Silent Harbor,Ember,Hip-Hop,Independent,2017-03-06,170,True,95,0.688
+TR00673,Static Daydream,Glass Tides,Neon EP,Electronic,Bluebird Music,2025-06-03,158,False,131,0.676
+TR00674,Rain Gold,Odin Rosen ,Static Vol. 2,  pop ,Independent,2024-06-30,188,False,112,0.582
+TR00675,Polaroid on Highway,Glass Tides,Neon Tapes,Electronic,Bluebird Music,2024-11-22,162,False,119,0.829
+TR00676,Ember under Afterglow,Rafa Moreau,Runaway Sessions,Rock,Kestrel Audio,2016-11-18,210,False,126,0.81
+TR00677,Horizon and Gold,Nova Wren,Horizon,R&B,Independent,2018-05-12,105,False,96,0.352
+TR00678,Silver Horizon,Nova Moreau ,Rain Tapes,Pop,Kestrel Audio,2024-12-16,245,False,109,0.625
+TR00679,Horizon Dreams,Odin Wren,Fever Vol. 1,Electronic,Sidewalk Sounds,2022-04-01,222,False,120,0.757
+TR00680,Bloom in Shadows,Remy Wren,Skyline Tapes,Indie,Kestrel Audio,2024-11-06,128,False,112,0.732
+TR00681,Gravity,Rafa Marsh,Cherry,Rock,Sidewalk Sounds,2019-06-02,242,False,101,0.886
+TR00682,Summer,Indigo Satellites,Fever Tapes,Lo-Fi,Sidewalk Sounds,2024-11-29,105,False,84,0.407
+TR00683,Polaroid of Window,Leila Ito,Gold EP,Indie,Kestrel Audio,2025-05-13,257,True,93,0.656
+TR00684,Satellite Neon,Wild Arcade,Lights Tapes,Hip-Hop,Bluebird Music,2025-02-27,200,False,98,0.61
+TR00685,Shadows,Rafa Quinn,Satellite Sessions,Indie,Northlight Records,2024-01-23,247,False,113,0.762
+TR00686,Runaway and Wildfire,Esme Moreau,Shadows Vol. 2,Hip-Hop,Kestrel Audio,2024-09-22,159,False,80,0.592
+TR00687,Heartbeat,The Paper Tigers,Static Vol. 2,Electronic,Sidewalk Sounds,2019-02-06,229,False,122,0.84
+TR00688,Ember,Rafa Marsh,Runaway Vol. 2,Rock,Sidewalk Sounds,2024-03-30,179,False,112,0.863
+TR00689,Lights under Wildfire,Juno Delacroix,Runaway Vol. 2,Electronic,Northlight Records,2020-03-11,217,False,132,0.657
+TR00690,Midnight Echoes,The Static Gardens,Echoes Vol. 2,Lo-Fi,Northlight Records,2021-07-03,140,False,76,0.381
+TR00691,Lights,Theo Ito,Rain Sessions,R&B,Independent,2020-07-17,258,False,73,0.539
+TR00692,Dreams Fever,Leila Brandt,Midnight Tapes,Latin,Bluebird Music,2020-12-17,213,False,90,0.644
+TR00693,Afterglow Dreams,The Static Tides,Fever Tapes,  electronic ,Bluebird Music,2019-07-11,212,False,120,0.817
+TR00694,Tides Cherry,Elio Ito,Dreams Sessions,  electronic ,Independent,2021-11-10,152,False,123,0.808
+TR00695,Thunder Daydream,Ari Wren,Neon Vol. 1, Pop,Sidewalk Sounds,2020-07-11,259,False,100,0.778
+TR00696,Dreams Velocity,Northern Orchard,Thunder Tapes,Indie,Bluebird Music,2022-03-27,185,False,123,0.786
+TR00697,Ember,Esme Delacroix,Horizon Vol. 1,Indie,Independent,2021-09-18,143,False,110,0.411
+TR00698,Window after Paper,Elio Castell,Ocean Vol. 1,Pop,Independent,2021-07-03,142,False,102,0.889
+TR00699,Gravity and Polaroid,Theo Okafor,Echoes,Latin,Sidewalk Sounds,2024-05-11,107,False,93,0.753
+TR00700,Midnight,Electric Echo,Velocity Vol. 2,R&B,Northlight Records,2025-02-17,180,True,79,0.438
+TR00701,Bloom after Satellite,The Copper Motel,Static,Pop,Kestrel Audio,2022-05-17,237,True,107,0.893
+TR00702,Polaroid Polaroid,Midnight Arcade,Daydream Vol. 1,Pop,Independent,2025-08-14,183,False,124,0.767
+TR00703,Wildfire,Juno Delacroix,Wildfire Vol. 1,Electronic,Northlight Records,2024-09-18,211,True,131,0.763
+TR00704,satellite of midnight,Lunar Foxes,Velocity Tapes,Indie,Sidewalk Sounds,2016-01-04,161,False,109,0.581
+TR00705,Rain,Zara Brandt,Fever Tapes,Rock,Kestrel Audio,2025-06-07,220,True,146,0.861
+TR00706,Heartbeat after Skyline,Rafa Marsh,Paper EP,Rock,Sidewalk Sounds,2018-01-18,181,False,143,0.658
+TR00707,Lights,The Velvet Atlas,Fever EP,Electronic,Sidewalk Sounds,2025-03-10,305,False,124,0.947
+TR00708,Shadows Horizon,Yuki Delacroix,Neon Sessions,Electronic,Independent,2025-08-31,236,False,120,0.697
+TR00709,Gold,The Paper Tigers,Daydream Vol. 2,Electronic,Sidewalk Sounds,2019-04-21,231,True,122,0.696
+TR00710,Dreams on Lights,Remy Kenji,Ember Vol. 2,Electronic,Independent,2024-01-12,276,False,119,0.905
+TR00711,Runaway,Mira Quinn,Bloom Sessions,Indie,Northlight Records,2024-12-15,143,True,119,0.57
+TR00712,Velocity in Highway,The Wandering Tigers,Skyline Tapes,Hip-Hop,Kestrel Audio,2025-09-05,262,False,95,0.801
+TR00713,Bloom,Sana Kenji,Wildfire Vol. 1,Indie,Sidewalk Sounds,2024-09-14,189,False,90,0.44
+TR00714,Bloom of Tides,Nova Moreau,Window Sessions,Pop,Kestrel Audio,2025-01-19,178,False,101,0.751
+TR00715,Daydream under Static,Velvet Arcade,Static Vol. 1,R&B,Northlight Records,2025-04-16,226,False,66,0.426
+TR00716,Thunder Summer,Lior Brandt,Cherry,Hip-Hop,Sidewalk Sounds,2024-09-16,153,True,87,0.633
+TR00717,Paper in Echoes,Static Orchard,Tides Sessions,Jazz,Northlight Records,2024-06-25,177,False,133,0.538
+TR00718,Daydream Echoes,Velvet Machines,Fever EP,Rock,Independent,2019-09-17,252,False,131,0.723
+TR00719,Velocity, Remy Kenji,Neon Tapes,Electronic,Independent,2019-07-16,257,False,128,0.784
+TR00720,Window Highway,Pale Gardens,Ocean EP,Rock,Sidewalk Sounds,2024-10-27,239,False,128,0.889
+TR00721,Midnight Midnight,Zara Wren,Dreams Tapes,Electronic,Kestrel Audio,2016-09-26,234,True,127,0.809
+TR00722,Rain Daydream,  zara wren ,Shadows,Electronic,Kestrel Audio,2025-01-31,207,False,123,0.915
+TR00723,Echoes,Theo Quinn,Satellite EP,Rock,Kestrel Audio,2016-03-24,279,False,134,0.803
+TR00724,Cherry Midnight,The Static Gardens,Runaway Vol. 2,Lo-Fi,Northlight Records,2023-05-29,114,False,88,0.281
+TR00725,Lights Neon,Broken Atlas,Shadows,Pop,Northlight Records,2020-11-27,258,False,103,0.895
+TR00726,Wildfire in Thunder ,Pale Ghosts,Echoes Sessions,Rock,Northlight Records,2016-05-12,214,False,103,0.849
+TR00727,Thunder under Paper,Zara Lindqvist,Rain Tapes,Pop,Independent,2017-04-04,295,False,116,0.581
+TR00728,Thunder Window,Yuki Lindqvist,Rain Sessions,Rock,Independent,2020-02-25,221,False,111,0.848
+TR00729,Midnight and Ocean,Esme Moreau,Shadows Sessions,Hip-Hop,Kestrel Audio,2025-06-20,215,False,91,0.579
+TR00730,Skyline,Kai Lindqvist,Tides Tapes,LO-FI,Sidewalk Sounds,2017-01-14,195,False,81,0.179
+TR00731,Afterglow Rain,Lunar Gardens,Summer Vol. 2,pop,Northlight Records,2025-03-31,253,False,102,0.833
+TR00732,Paper Highway,Lior Lindqvist,Wildfire Vol. 1,Indie,Sidewalk Sounds,2017-02-15,216,False,125,0.733
+TR00733,Tides Fever,Golden Orchard,Polaroid,Rock,Kestrel Audio,2023-05-06,184,True,133,0.632
+TR00734,Daydream after Fever,Rafa Marsh,Velocity,Rock ,Sidewalk Sounds,2021-10-12,131,False,127,0.732
+TR00735,Window and Tides,Leila Ito,Static Tapes,R&B,Kestrel Audio,2024-02-26,237,False,99,0.411
+TR00736,Window,Atomic Comets,Silver,Indie,Northlight Records,2024-02-23,193,False,101,0.603
+TR00737,Rain in Echoes,Glass Comets,Gravity Sessions,R&B,Northlight Records,2021-09-07,228,False,83,0.352
+TR00738,Window,The Static Saints,Static Tapes,Indie,Bluebird Music,2019-06-30,192,False,105,0.649
+TR00739,Bloom Thunder,Theo Quinn,Window EP,Rock,Kestrel Audio,2019-05-13,219,False,116,0.81
+TR00740,Midnight of Ember,STATIC LANTERNS,Neon Tapes,Rock,Northlight Records,2025-05-15,183,False,110,0.93
+TR00741,Velocity Velocity,Wild Gardens,Fever Sessions,Hip-Hop,Bluebird Music,2025-02-08,160,True,81,0.691
+TR00742,Neon Gold,The Static Tides,Afterglow Vol. 2,Electronic,Bluebird Music,2022-05-27,189,False,128,0.958
+TR00743,Gravity Lights,Faded Kites,Cherry Vol. 1,R&B,Kestrel Audio,2024-06-28,222,False,74,0.681
+TR00744,Afterglow Summer,Sana Castell,Velocity Vol. 2,Pop,Independent,2018-01-28,259,False,130,0.887
+TR00745,Echoes Skyline,Saint Wolves,Midnight Sessions,Hip-Hop,Independent,2025-12-01,167,False,98,0.586
+TR00746,Polaroid Window,Rafa Marsh,Gold,Rock,Sidewalk Sounds,2018-12-17,239,False,116,0.721
+TR00747,Skyline Midnight,  wild arcade ,Window EP,Hip-Hop,Bluebird Music,2022-01-17,233,True,89,0.593
+TR00748,Daydream Satellite,Pale Machines,Thunder Vol. 1,Pop,Independent,2019-06-14,179,False,123,0.705
+TR00749,Dreams Gold,Leila Ito,Skyline Vol. 1,Indie,Kestrel Audio,2021-10-26,140,False,131,0.523
+TR00750,Thunder of Fever,Pale Machines,Window Vol. 2,Pop,Independent,2022-03-31,184,False,123,0.558
+TR00751,Lights,Elio Vale,Lights Vol. 1,R&B,Sidewalk Sounds,2021-10-13,192,False,96,0.461
+TR00752,Highway,The Glass Ghosts,Heartbeat EP,Pop,Sidewalk Sounds,2023-11-27,232,False,115,0.876
+TR00753,Neon Skyline,Yuki Quinn,Polaroid EP,Hip-Hop,Bluebird Music,2018-12-29,195,True,97,0.598
+TR00754,Thunder,Crimson Orchard,Bloom,Latin,Bluebird Music,2018-09-26,173,False,97,0.912
+TR00755,Satellite,Neon Arcade,Skyline Vol. 1,Electronic,Independent,2023-10-12,183,False,125,0.962
+TR00756,Neon,Zara Quinn,Daydream Tapes,Electronic,Sidewalk Sounds,2016-05-28,192,True,132,0.911
+TR00757,Tides Summer,Yuki Lindqvist,Skyline EP,Rock,Independent,2022-02-08,216,False,101,0.771
+TR00758, Static and Runaway,Neon Arcade,Satellite Vol. 2,Rock,Independent,2023-08-26,235,True,136,0.607
+TR00759,Bloom Window,Lunar Kites,Thunder, Electronic,Sidewalk Sounds,2025-03-10,152,False,126,0.714
+TR00760,Echoes after Ember,Neon Arcade,Gold Sessions,Rock,Independent,2022-10-20,285,False,104,0.654
+TR00761,Gravity Wildfire,The Wandering Tigers,Runaway,  rock ,Kestrel Audio,2016-12-24,254,True,107,0.62
+TR00762,Silver Midnight,The Crimson Owls,Echoes,Indie,Northlight Records,2025-01-31,154,False,120,0.727
+TR00763,Heartbeat on Rain,The Atomic Tigers,Shadows Tapes,R&B,Sidewalk Sounds,2021-10-14,242,False,72,0.596
+TR00764,Paper,Leila Ito,Thunder Vol. 2,Indie,Kestrel Audio,2024-10-30,168,False,103,0.571
+TR00765,Shadows and Paper,Pale Gardens,Heartbeat Vol. 2,Rock,Sidewalk Sounds,2020-02-22,206,False,145,0.756
+TR00766,Neon for Shadows,Velvet Machines,Polaroid EP,Rock,Independent,2019-12-27,162,False,148,0.771
+TR00767,Cherry Thunder,Glass Tides,Runaway Vol. 1,Electronic,Bluebird Music,2019-06-25,183,False,124,0.963
+TR00768,Silver Rain,Elio Castell,Highway Sessions,Pop,Independent,2024-08-10,211,False,104,0.645
+TR00769,Bloom,Elio Ito,Silver Vol. 1,Electronic,Independent,2018-05-28,227,False,118,0.767
+TR00770,Tides after Dreams,Elio Castell,Paper EP,Pop ,Independent,2020-07-19,197,False,122,0.764
+TR00771,Satellite Skyline,Lior Kenji,Afterglow EP,Lo-Fi,Kestrel Audio,2023-10-21,181,False,77,0.423
+TR00772,Bloom for Wildfire,Theo Quinn,Satellite EP,Rock,Kestrel Audio,2021-10-27,218,False,136,0.94
+TR00773,Tides,Golden Motel,Highway Vol. 1,Electronic,Sidewalk Sounds,2024-11-16,205,True,125,0.803
+TR00774,Bloom Lights,Lunar Owls,Gold Tapes,Hip-Hop,Kestrel Audio,2025-04-30,149,False,90,0.657
+TR00775,Tides,The Neon Tigers,Fever Vol. 2,Rock,Kestrel Audio,2016-10-04,178,True,112,0.783
+TR00776,Gravity and Shadows,Lunar Gardens,Thunder Sessions,Pop,Northlight Records,2023-09-05,184,False,104,0.706
+TR00777,Bloom Runaway,Neon Arcade,Velocity Tapes, Rock,Independent,2025-04-09,174,True,103,0.904
+TR00778,Summer under Silver,Leila Brandt,Static,Latin,Bluebird Music,2020-05-04,186,False,108,0.842
+TR00779,Tides of Neon,The Faded Motel,Gold Sessions,Electronic,Northlight Records,2022-03-03,208,False,124,0.763
+TR00780,Daydream under Lights,Broken Kites,Afterglow Tapes,Pop ,Bluebird Music,2021-09-05,105,True,111,0.63
+TR00781,Lights,Atomic Motel ,Daydream Sessions,Pop,Sidewalk Sounds,2019-08-28,171,True,121,0.743
+TR00782,Skyline for Paper,Ari Lindqvist,Velocity EP,Hip-Hop,Northlight Records,2023-12-02,202,False,96,0.667
+TR00783,Shadows Daydream,Indigo Satellites,Afterglow Vol. 2,Lo-Fi,Sidewalk Sounds,2023-09-05,263,False,76,0.205
+TR00784,Dreams,The Golden Avenue,Midnight Vol. 2,Indie,Kestrel Audio,2023-05-24,192,False,106,0.487
+TR00785,Paper on Polaroid,Zara Lindqvist,Gold Sessions,Pop,Independent,2016-07-09,143,False,98,0.85
+TR00786,Heartbeat Skyline,Rafa Moreau,Skyline Sessions,Rock,Kestrel Audio,2019-04-04,149,False,141,0.608
+TR00787,Dreams,Wild Gardens,Summer Vol. 1,Jazz,Bluebird Music,2016-05-10,213,False,109,0.504
+TR00788,Polaroid of Lights,Jonah Castell ,Summer Sessions,Electronic,Sidewalk Sounds,2019-10-09,222,False,131,0.804
+TR00789,Velocity,Yuki Quinn,Summer,Hip-Hop,Bluebird Music,2021-01-02,193,True,94,0.793
+TR00790,Midnight under Heartbeat,Rafa Marsh,Runaway Vol. 1,Rock,Sidewalk Sounds,2019-11-19,285,False,123,0.831
+TR00791,Cherry on Rain,ELIO CASTELL,Velocity Tapes,Pop,Independent,2020-02-08,231,False,129,0.693
+TR00792,Afterglow after Paper,Wild Arcade,Lights Vol. 2,Hip-Hop,Bluebird Music,2025-10-02,143,True,100,0.8
+TR00793,Ember for Static,Cass Marsh,Paper,Pop,Independent,2021-02-22,214,False,102,0.664
+TR00794,Daydream in Cherry,Yuki Delacroix,Midnight,Electronic,Independent,2022-10-23,267,False,120,0.925
+TR00795,Highway,Ari Brandt,Gold Vol. 1,Lo-Fi,Kestrel Audio,2024-11-09,196,False,76,0.157
+TR00796,Ember Silver,Cass Brandt,Horizon EP,Rock,Kestrel Audio,2017-04-20,230,False,113,0.706
+TR00797,Tides of Tides,Sana Delacroix,Polaroid Vol. 1,Electronic,Independent,2016-02-23,206,False,127,0.855
+TR00798,Ocean on Shadows,Atomic Machines,Highway Vol. 1,Rock,Northlight Records,2016-12-03,136,False,121,0.684
+TR00799,Thunder Highway,The Velvet Orchard,Summer Vol. 2,Pop,Bluebird Music,2016-06-06,160,False,119,0.83
+TR00800,Tides Rain,Indigo Ghosts,Wildfire Vol. 1,Hip-Hop,Independent,2020-09-29,221,True,84,0.841
+TR00801,Rain Window,Hollow Satellites ,Tides Tapes,Rock,Bluebird Music,2020-03-10,188,False,107,0.636
+TR00802,Silver Summer,Mira Quinn,Highway Vol. 1,Indie,Northlight Records,2025-01-12,134,False,107,0.575
+TR00803,Cherry,Cass Okafor,Satellite Sessions,Indie,Northlight Records,2021-04-10,221,False,102,0.578
+TR00804,Rain Thunder,Indigo Wolves,Lights EP,Hip-Hop,Kestrel Audio,2021-09-24,207,True,92,0.553
+TR00805,Satellite Echoes,Remy Kenji,Polaroid Vol. 1,Indie,Independent,2024-07-12,186,False,130,0.651
+TR00806,Polaroid,Elio Castell,Paper Tapes,Pop,Independent,2025-08-02,207,False,121,0.844
+TR00807,Silver Static,Indigo Wolves,Skyline Vol. 1,R&B,Kestrel Audio,2016-06-20,132,False,73,0.518
+TR00808,Paper,Midnight Owls,Neon Vol. 1,Rock,Kestrel Audio,2018-06-05,228,False,126,0.623
+TR00809,Runaway Wildfire,Lunar Foxes,Horizon Vol. 1,Latin,Sidewalk Sounds,2020-05-02,165,False,108,0.822
+TR00810,Polaroid and Ocean,Silent Avenue,Neon EP,Electronic,Kestrel Audio,2025-06-29,202,False,132,0.74
+TR00811,Gold,Kai Rosen,Fever EP,Electronic,Sidewalk Sounds,2020-07-26,164,False,124,0.871
+TR00812,Velocity,The Northern Atlas,Echoes Tapes,Electronic,Independent,2016-01-05,200,False,127,0.822
+TR00813,Wildfire in Tides,Saint Avenue,Runaway Vol. 2,R&B,Sidewalk Sounds,2020-12-19,188,True,72,0.688
+TR00814,Heartbeat Silver,Rafa Moreau,Polaroid Vol. 1,Rock,Kestrel Audio,2022-10-16,230,False,107,0.649
+TR00815,Silver in Static,Cass Vale,Bloom EP,Electronic,Sidewalk Sounds,2020-03-20,178,False,127,0.898
+TR00816,Echoes Midnight,Golden Lanterns,Dreams Vol. 2,Hip-Hop,Independent,2025-01-27,217,False,85,0.577
+TR00817,Midnight,Cass Vale,Midnight EP,R&B,Sidewalk Sounds,2022-01-21,228,False,89,0.506
+TR00818,Window,elio delacroix,Tides Vol. 1,  hip-hop ,Northlight Records,2024-07-29,223,False,96,0.653
+TR00819,Dreams and Lights,Lunar Machines,Window Tapes,Pop,Northlight Records,2016-03-01,211,False,120,0.646
+TR00820,Gold under Neon,Yuki Quinn,Cherry EP,Hip-Hop,Bluebird Music,2025-02-02,178,True,95,0.681
+TR00821,Bloom Skyline,Milo Quinn,Fever Sessions,Hip-Hop,Northlight Records,2021-07-18,242,False,82,0.762
+TR00822,Shadows Afterglow,Paper Lanterns,Bloom Tapes,Hip-Hop,Kestrel Audio,2019-02-11,200,True,89,0.6
+TR00823,Rain,The Neon Tigers,Paper Tapes, R&B,Kestrel Audio,2019-04-04,306,False,69,0.374
+TR00824,Rain,Neon Signal,Gravity EP,Pop,Bluebird Music,2024-09-08,215,False,112,0.73
+TR00825,Heartbeat Polaroid,Broken Atlas,Skyline Vol. 2,Pop,Northlight Records,2017-03-04,214,False,102,0.8
+TR00826,Satellite,Atomic Motel,Daydream Vol. 2,Electronic,Sidewalk Sounds,2018-07-05,161,False,124,0.943
+TR00827,Daydream,Odin Quinn,Paper Vol. 2,Pop,Independent,2019-06-07,218,True,99,0.76
+TR00828,Window and Skyline,Saint Kites,Dreams Vol. 1,Hip-Hop,Independent,2023-10-28,188,False,84,0.685
+TR00829,Daydream,Electric Wolves,Afterglow EP,Rock,Bluebird Music,2021-06-15,160,False,113,0.762
+TR00830,Highway,Yuki Lindqvist,Window,Rock,Independent,2018-10-14,208,False,104,0.809
+TR00831,Polaroid,Northern Orchard,Paper Sessions,Indie,Bluebird Music,2020-07-09,227,False,107,0.424
+TR00832,Wildfire after Runaway,Lunar Foxes,Heartbeat Vol. 2,Latin,Sidewalk Sounds,2019-11-16,203,False,104,0.843
+TR00833,Neon in Window,Silent Comets,Bloom Tapes,Hip-Hop,Sidewalk Sounds,2025-10-12,260,True,92,0.633
+TR00834,Silver,The Paper Signal,Gravity Sessions,Rock,Bluebird Music,2021-08-22,274,False,102,0.693
+TR00835,Tides,Neon Tigers,Skyline Vol. 1,Pop,Independent,2020-02-28,234,False,116,0.771
+TR00836,Bloom after Gold,Solar Satellites,Bloom EP,Hip-Hop,Bluebird Music,2018-08-01,196,False,89,0.7
+TR00837,Shadows Highway,Yuki Moreau,Gold Vol. 1,Pop,Kestrel Audio,2021-07-19,280,False,127,0.677
+TR00838,Paper Polaroid,Lior Brandt,Silver Vol. 1,Rock,Sidewalk Sounds,2024-02-28,153,False,109,0.745
+TR00839,Tides Tides,Lunar Foxes,Gold EP,Hip-Hop,Sidewalk Sounds,2019-03-07,208,True,99,0.648
+TR00840,Gravity,Cass Marsh,Lights Sessions,Pop,Independent,2022-12-19,277,True,106,0.561
+TR00841,Ocean of Paper,Solar Gardens,Ocean Sessions,Hip-Hop,Kestrel Audio,2017-06-19,149,True,85,0.819
+TR00842,Neon Velocity,Jonah Castell,Paper,Electronic,Sidewalk Sounds,2021-02-01,156,False,126,0.682
+TR00843,Paper,Atomic Ghosts ,Horizon EP,Electronic,Kestrel Audio,2025-01-02,163,False,132,0.728
+TR00844,Lights Lights,Leila Ito,Lights Sessions,INDIE,Kestrel Audio,2022-09-06,144,False,98,0.46
+TR00845,Ember under Horizon,The Crimson Owls,Skyline Tapes,Pop,Northlight Records,2023-08-16,176,True,111,0.686
+TR00846,Echoes,Zara Brandt,Echoes Vol. 2,Rock,Kestrel Audio,2025-03-08,228,False,111,0.603
+TR00847,Satellite Gold,Zara Quinn,Fever,Electronic,Sidewalk Sounds,2020-11-19,209,True,123,0.885
+TR00848,Fever in Lights,Ari Brandt,Bloom Vol. 2,Lo-Fi,Kestrel Audio,2018-05-04,215,False,86,0.448
+TR00849,Static,Milo Quinn,Velocity Vol. 2,Pop,Northlight Records,2025-07-14,249,False,96,0.693
+TR00850,Runaway,Northern Orchard,Midnight Vol. 1,ROCK,Bluebird Music,2020-06-20,204,False,141,0.898
+TR00851,Gravity Midnight,Remy Kenji,Gold Vol. 1,Electronic,Independent,2025-04-05,217,True,130,0.74
+TR00852,Horizon after Heartbeat,Milo Castell,Velocity Sessions,Pop,Sidewalk Sounds,2018-01-05,205,False,119,0.746
+TR00853,Ocean and Gold,Faded Harbor,Paper,Pop,Sidewalk Sounds,2021-02-08,196,False,122,0.621
+TR00854,Neon Neon,Wild Gardens,Gold Sessions,Indie,Bluebird Music,2024-01-04,234,False,107,0.786
+TR00855,Runaway,Crimson Orchard,Bloom Sessions,Latin,Bluebird Music,2017-02-10,194,False,96,0.774
+TR00856,Paper Fever,Broken Lanterns,Cherry Sessions,R&B,Independent,2025-10-08,218,False,89,0.627
+TR00857,Paper in Polaroid,The Neon Satellites,Midnight,Pop,Bluebird Music,2024-03-09,268,False,124,0.686
+TR00858,Gravity for Cherry,Atomic Motel,Wildfire Vol. 1,Electronic,Sidewalk Sounds,2019-10-29,176,False,118,0.97
+TR00859,Satellite Polaroid,Rafa Marsh,Ember Vol. 2,Rock,Sidewalk Sounds,2024-12-14,231,False,115,0.709
+TR00860,Horizon Satellite,The Wandering Mirrors,Bloom EP,Rock,Sidewalk Sounds,2024-06-05,139,False,104,0.941
+TR00861,Summer and Echoes,The Glass Signal,Highway EP,Latin,Kestrel Audio,2022-06-18,287,False,100,0.884
+TR00862,Bloom Horizon,The Paper Signal,Ocean,Rock,Bluebird Music,2017-12-06,275,False,136,0.905
+TR00863,Daydream Static,Sana Solis,Wildfire EP,R&B,Northlight Records,2024-04-05,203,True,65,0.387
+TR00864,Shadows in Gold,Lucky Owls,Highway,Pop,Northlight Records,2016-09-23,183,False,125,0.626
+TR00865,Gold,Yuki Quinn,Fever Vol. 1,Pop,Bluebird Music,2020-12-08,191,False,119,0.617
+TR00866,Velocity and Gold,Midnight Mirrors,Shadows,R&B,Bluebird Music,2025-03-06,200,False,65,0.692
+TR00867,Rain Ember,Indigo Ghosts,Gold,Hip-Hop,Independent,2024-08-24,219,True,86,0.633
+TR00868,Wildfire in Afterglow,Static Lanterns,Skyline EP,Rock,Northlight Records,2024-05-06,209,False,124,0.831
+TR00869,Dreams on Cherry,Faded Harbor,Gold Vol. 1,Rock,Sidewalk Sounds,2016-07-29,173,True,100,0.752
+TR00870,Ember Velocity,odin rosen,Gravity Vol. 1,Pop,Independent,2019-03-23,207,False,128,0.573
+TR00871,Bloom Polaroid,Glass Signal,Satellite Sessions,Hip-Hop,Bluebird Music,2019-02-02,216,True,97,0.703
+TR00872,Horizon Daydream,Static Echo,Gold EP,Rock,Independent,2022-10-20,148,False,115,0.865
+TR00873,Rain,Saint Signal,Lights Sessions, R&B,Independent,2024-01-04,176,False,86,0.351
+TR00874,Shadows,Kai Lindqvist,Daydream,Pop,Sidewalk Sounds,2021-10-06,259,False,117,0.584
+TR00875,Wildfire Cherry,Golden Orchard,Tides Tapes,Rock,Kestrel Audio,2020-04-06,158,False,106,0.798
+TR00876,Neon of Afterglow,Atomic Motel,Dreams EP,Electronic,Sidewalk Sounds,2021-08-06,226,True,122,0.654
+TR00877,Afterglow in Ocean,Juno Delacroix,Ocean EP,Electronic,Northlight Records,2022-09-02,217,False,130,0.73
+TR00878,Gravity,Elio Okafor,Wildfire Sessions,Electronic,Bluebird Music,2025-02-25,157,True,127,0.726
+TR00879,Summer under Bloom,Elio Kenji,Static,Pop,Bluebird Music,2024-08-27,237,False,113,0.711
+TR00880,Dreams Skyline,Electric Parade,Silver Tapes,Electronic,Kestrel Audio,2024-11-02,272,False,131,0.947
+TR00881,Thunder of Ocean,Lunar Gardens,Thunder Sessions,Pop,Northlight Records,2022-04-12,148,False,128,0.8
+TR00882,Wildfire on Paper,  theo quinn ,Dreams Vol. 1,Rock,Kestrel Audio,2016-08-05,229,False,139,0.893
+TR00883,Summer,Saint Lanterns,Runaway Sessions,Pop,Kestrel Audio,2017-12-30,218,False,98,0.63
+TR00884,Satellite of Rain,Velvet Echo,Gold Sessions,Hip-Hop,Sidewalk Sounds,2022-08-02,190,False,99,0.713
+TR00885,Ocean and Shadows,Cass Marsh,Static Vol. 1,Pop,Independent,2022-01-01,128,False,109,0.795
+TR00886,Echoes Runaway, Sana Delacroix,Summer Sessions,Electronic,Independent,2020-03-19,209,False,130,0.659
+TR00887,Echoes Paper,The Saint Gardens,Ocean Sessions,Rock,Sidewalk Sounds,2025-08-22,187,False,128,0.874
+TR00888,Summer under Lights,The Northern Atlas,Velocity EP,Hip-Hop,Independent,2018-05-08,162,True,82,0.714
+TR00889,Neon Lights,Pale Machines,Static EP,Pop,Independent,2025-05-28,196,False,96,0.565
+TR00890,Bloom Lights,Sana Delacroix,Thunder Tapes,ELECTRONIC,Independent,2021-05-11,212,False,126,0.725
+TR00891,Window,Lunar Foxes,Polaroid Sessions,Latin,Sidewalk Sounds,2023-07-24,180,False,109,0.779
+TR00892,Rain in Neon,Ari Wren,Daydream EP,Pop,Sidewalk Sounds,2024-05-05,221,False,102,0.862
+TR00893,Polaroid on Gold ,Yuki Quinn,Neon Vol. 1,Hip-Hop,Bluebird Music,2021-11-24,202,True,92,0.736
+TR00894,Horizon on Horizon,Rafa Quinn,Satellite EP,Indie,Northlight Records,2019-04-18,228,False,123,0.572
+TR00895,Window Paper,Atomic Motel,Static Tapes,ELECTRONIC,Sidewalk Sounds,2024-10-24,181,False,123,0.829
+TR00896,Ocean on Window,The Wandering Tigers,Summer Tapes,Hip-Hop,Kestrel Audio,2024-10-24,221,False,91,0.622
+TR00897,Satellite Runaway,The Static Saints,Wildfire Sessions,Indie,Bluebird Music,2016-06-12,190,False,108,0.496
+TR00898,Shadows Echoes,The Lunar Ghosts,Highway Sessions,Pop,Bluebird Music,2024-05-24,260,True,124,0.734
+TR00899,Fever in Ocean,Pale Satellites,Satellite Vol. 1,Pop,Kestrel Audio,2021-07-28,109,True,121,0.849
+TR00900,Echoes,Nova Vale,Gravity Sessions,Pop,Independent,2025-02-20,105,False,108,0.837
+TR00901,Polaroid Tides,Golden Orchard,Ember,Rock,Kestrel Audio,2017-04-26,279,False,143,0.675
+TR00902,Horizon Neon,Electric Parade,Velocity Sessions,Electronic,Kestrel Audio,2025-10-16,156,False,121,0.726
+TR00903,Thunder Fever,Atomic Comets,Lights Sessions,Indie,Northlight Records,2024-08-08,206,False,94,0.437
+TR00904,Static after Skyline,Odin Quinn,Gold Vol. 1,Pop,Independent,2024-12-11,237,False,122,0.702
+TR00905,Summer,Crimson Tigers,Dreams EP,  latin ,Kestrel Audio,2024-02-26,140,True,90,0.724
+TR00906,Rain Dreams,Yuki Hart,Silver Vol. 2,Hip-Hop,Independent,2023-06-02,257,False,93,0.722
+TR00907,Lights for Dreams,Milo Ito,Ember Tapes,Indie,Independent,2023-07-20,188,False,118,0.712
+TR00908,Satellite,The Wandering Tigers,Skyline Vol. 2,Hip-Hop,Kestrel Audio,2016-10-07,252,False,81,0.581
+TR00909,Skyline,Ari Wren,Velocity Vol. 2,Rock,Sidewalk Sounds,2020-10-03,207,False,116,0.804
+TR00910,Thunder after Window,The Atomic Tigers,Runaway Sessions,Rock,Sidewalk Sounds,2025-10-19,211,False,118,0.651
+TR00911,Lights and Highway,Sana Delacroix,Fever Tapes,Electronic,Independent,2024-11-13,219,False,130,0.92
+TR00912,Heartbeat on Summer,Zara Kenji,Runaway Vol. 1,Electronic,Kestrel Audio,2022-09-06,192,False,118,0.862
+TR00913,Midnight,Rafa Marsh ,Skyline,Rock,Sidewalk Sounds,2016-06-27,208,False,135,0.865
+TR00914,Wildfire of Lights,Static Lanterns,Lights Vol. 1,Rock,Northlight Records,2025-07-11,302,False,105,0.874
+TR00915,Dreams Gravity,Midnight Owls,Lights Tapes,Rock,Kestrel Audio,2024-04-10,217,False,148,0.642
+TR00916,Bloom,Remy Solis,Paper Vol. 1,Electronic,Northlight Records,2023-09-03,172,False,118,0.652
+TR00917,Neon,Lunar Owls,Fever Sessions,Pop,Kestrel Audio,2025-01-31,227,False,96,0.567
+TR00918,Velocity Neon,Saint Signal,Fever Vol. 2,Hip-Hop,Independent,2022-01-06,217,False,100,0.673
+TR00919,Summer Tides,Glass Motel,Paper Sessions,R&B,Sidewalk Sounds,2019-08-15,195,False,90,0.617
+TR00920,Ocean Tides,Electric Wolves,Heartbeat Tapes,Rock,Bluebird Music,2025-01-28,162,False,138,0.623
+TR00921,Echoes Cherry,Cass Solis,Daydream Sessions,R&B,Kestrel Audio,2020-02-19,115,False,78,0.647
+TR00922,Gravity on Ember,Copper Owls,Echoes Tapes,Hip-Hop,Sidewalk Sounds,2018-03-31,223,False,97,0.722
+TR00923,Velocity Horizon,Glass Foxes,Echoes Sessions,Rock,Northlight Records,2022-02-10,230,False,106,0.751
+TR00924,Highway on Polaroid,Neon Arcade,Tides,Rock,Independent,2025-04-19,236,False,111,0.626
+TR00925,Rain,The Wild Wolves,Thunder Tapes,Electronic,Kestrel Audio,2018-03-06,172,False,130,0.891
+TR00926,Gold,Milo Moreau,Echoes Vol. 1,Indie,Northlight Records,2016-05-11,188,True,104,0.629
+TR00927,Silver on Ember,Nova Ito,Tides Tapes,R&B,Independent,2025-02-16,244,False,65,0.478
+TR00928,Daydream Skyline,Leila Ito,Highway,Indie,Kestrel Audio,2018-12-26,176,False,126,0.46
+TR00929,Static for Bloom,Midnight Arcade,Velocity Vol. 2,Electronic,Independent,2017-12-04,271,False,132,0.662
+TR00930,Silver under Shadows,Saint Lanterns,Horizon Vol. 2,Pop,Kestrel Audio,2022-07-18,132,False,127,0.744
+TR00931,Static,Nova Wren,Rain Tapes,R&B,Independent,2019-12-31,237,False,77,0.539
+TR00932,Neon Runaway,Lunar Machines,Lights Vol. 2,Pop,Northlight Records,2019-09-10,180,False,122,0.727
+TR00933,Fever Tides,The Static Tides,Gravity Vol. 1,Pop,Bluebird Music,2020-06-07,167,False,118,0.568
+TR00934,Wildfire Runaway,Zara Wren,Paper EP,Electronic,Kestrel Audio,2022-08-08,157,False,120,0.907
+TR00935,Daydream,Indigo Ghosts,Cherry Vol. 2,Latin,Independent,2022-06-06,189,False,94,0.819
+TR00936,Midnight,The Northern Echo,Highway EP,Pop,Independent,2025-08-09,259,False,111,0.578
+TR00937,Polaroid Rain,Pale Gardens,Paper Vol. 1,Hip-Hop,Sidewalk Sounds,2017-07-19,231,False,90,0.709
+TR00938,Highway,Glass Signal,Summer,Hip-Hop,Bluebird Music,2019-11-25,195,False,88,0.837
+TR00939,Tides Velocity,Ari Solis,Horizon,Latin,Independent,2021-10-28,146,False,108,0.624
+TR00940,Wildfire,Faded Harbor,Ocean EP,Rock,Sidewalk Sounds,2023-07-31,147,False,119,0.631
+TR00941,Dreams Rain,The Static Gardens,Polaroid, Lo-Fi,Northlight Records,2025-03-05,232,False,83,0.284
+TR00942,Cherry Rain,The Lunar Ghosts ,Polaroid Vol. 2,Electronic,Bluebird Music,2022-08-20,164,True,129,0.926
+TR00943,Cherry on Paper,Odin Delacroix,Thunder Sessions,Latin,Kestrel Audio,2019-03-15,281,False,103,0.854
+TR00944,Tides Wildfire,Kai Brandt,Bloom Vol. 2,Latin ,Northlight Records,2025-11-16,182,False,108,0.735
+TR00945,Satellite Horizon,The Northern Atlas,Wildfire Sessions,Latin,Independent,2025-03-14,256,False,91,0.65
+TR00946,Neon,Remy Kenji,Echoes EP,Pop,Independent,2024-04-28,263,True,95,0.663
+TR00947,Rain under Highway, Sana Delacroix,Window Vol. 1,Electronic,Independent,2018-03-04,105,False,125,0.968
+TR00948,Velocity under Thunder,The Northern Echo,Paper EP,Latin,Independent,2019-11-23,137,False,92,0.768
+TR00949,Satellite,Pale Machines,Lights,Pop,Independent,2021-10-04,239,True,119,0.808
+TR00950,Dreams under Runaway,Milo Adeyemi,Daydream Vol. 2,Hip-Hop,Kestrel Audio,2018-09-18,206,False,94,0.603
+TR00951,Skyline Bloom,Neon Signal,Static EP,Pop,Bluebird Music,2017-08-06,215,False,124,0.684
+TR00952,Rain Afterglow,Copper Owls,Dreams Tapes,Rock,Sidewalk Sounds,2018-11-16,218,False,145,0.855
+TR00953,Dreams under Thunder,Elio Vale,Neon,Lo-Fi,Sidewalk Sounds,2024-11-30,188,False,75,0.248
+TR00954,Ember Tides,Yuki Delacroix,Midnight Tapes,Electronic,Independent,2018-06-22,252,False,122,0.732
+TR00955,Tides for Ember,The Wandering Tigers,Afterglow Sessions,Hip-Hop,Kestrel Audio,2017-06-22,214,True,81,0.649
+TR00956,Ember,The Hollow Ghosts,Satellite Vol. 2,R&B,Bluebird Music,2024-11-30,227,False,98,0.435
+TR00957,Heartbeat Fever,The Paper Harbor,Tides Vol. 2,Jazz,Sidewalk Sounds,2024-09-28,227,False,112,0.377
+TR00958,Skyline under Cherry,Faded Kites,Heartbeat Sessions,R&B,Kestrel Audio,2019-07-31,148,False,82,0.692
+TR00959,Echoes of Runaway,Cass Marsh,Dreams, Pop,Independent,2024-06-15,121,True,104,0.775
+TR00960,Fever Heartbeat,Faded Harbor,Thunder Vol. 1,Rock,Sidewalk Sounds,2023-12-12,165,True,143,0.808
+TR00961,Runaway Thunder,Faded Kites,Ember Vol. 2,R&B,Kestrel Audio,2023-05-27,213,True,89,0.491
+TR00962,Afterglow in Wildfire,Crimson Orchard,Gold Tapes,Latin,Bluebird Music,2025-03-24,145,False,96,0.612
+TR00963,Rain on Horizon,Lior Kenji,Rain Sessions,Lo-Fi,Kestrel Audio,2020-11-02,212,False,82,0.338
+TR00964,Satellite in Velocity,Ari Lindqvist,Fever,Hip-Hop,Northlight Records,2017-05-15,209,False,91,0.766
+TR00965,Cherry Satellite,The Paper Tigers,Highway Tapes,Electronic,Sidewalk Sounds,2023-10-24,224,False,124,0.959
+TR00966,Summer Shadows,Lunar Machines,Lights Vol. 1,Latin,Northlight Records,2024-01-27,201,False,103,0.639
+TR00967,Paper Heartbeat,Paper Satellites,Silver Vol. 1,R&B,Sidewalk Sounds,2024-03-28,210,False,73,0.651
+TR00968,Paper Gravity,Copper Rivers,Static Tapes,Electronic,Kestrel Audio,2024-10-19,198,True,118,0.853
+TR00969,Afterglow,Nova Moreau,Neon EP,Pop,Kestrel Audio,2024-11-11,148,False,118,0.65
+TR00970,Runaway,Electric Wolves,Heartbeat Sessions,Rock,Bluebird Music,2017-10-11,226,False,132,0.643
+TR00971,Bloom after Ocean,Golden Echo,Gravity Vol. 2,Pop ,Kestrel Audio,2023-07-11,257,False,101,0.602
+TR00972,Gold of Runaway,Atomic Motel,Velocity EP,Electronic,Sidewalk Sounds,2023-06-20,242,False,122,0.812
+TR00973,Summer Silver,Crimson Atlas,Cherry Vol. 1,Electronic,Independent,2018-01-29,167,False,118,0.718
+TR00974,Fever,Zara Wren,Shadows Vol. 1,Electronic,Kestrel Audio,2019-01-27,224,False,124,0.922
+TR00975,Polaroid,Odin Rosen,Daydream Vol. 1,Pop,Independent,2021-01-07,174,False,96,0.814
+TR00976,Summer Shadows,Crimson Orchard,Neon,Latin,Bluebird Music,2017-10-23,220,False,110,0.823
+TR00977,Echoes after Rain,Silent Harbor,Static Vol. 2,Hip-Hop,Independent,2018-05-17,182,False,92,0.785
+TR00978,Runaway Afterglow,Glass Signal,Velocity Sessions,Hip-Hop,Bluebird Music,2025-01-26,276,True,92,0.837
+TR00979,Bloom in Midnight,Yuki Moreau,Rain Tapes,Pop,Kestrel Audio,2025-03-23,196,False,113,0.754
+TR00980,Paper,The Copper Wolves,Summer Tapes,Indie,Bluebird Music,2024-05-22,105,False,122,0.584
+TR00981,Summer under Shadows,The Static Tides,Ocean Tapes,Electronic,Bluebird Music,2025-07-12,162,False,126,0.847
+TR00982,Summer,Crimson Arcade,Velocity,Electronic,Kestrel Audio,2016-12-25,250,False,131,0.921
+TR00983,Satellite Paper,Midnight Mirrors,Midnight Vol. 2,R&B,Bluebird Music,2020-01-04,311,False,65,0.539
+TR00984,Rain after Fever,Leila Ito,Daydream Sessions,Indie,Kestrel Audio,2017-04-28,193,False,132,0.434
+TR00985,Silver for Lights,The Northern Echo,Polaroid,Latin,Independent,2025-08-15,184,False,97,0.828
+TR00986,Cherry on Static,The Northern Echo,Rain Vol. 1,Latin,Independent,2021-03-21,181,False,107,0.779
+TR00987,Daydream,Copper Rivers,Thunder,Electronic,Kestrel Audio,2017-03-21,156,False,126,0.732
+TR00988,Horizon in Neon,Atomic Comets,Highway Vol. 1,Indie,Northlight Records,2020-03-18,146,False,112,0.632
+TR00989,Gravity for Midnight,Juno Delacroix,Midnight Vol. 2,Electronic,Northlight Records,2016-03-10,246,False,124,0.808
+TR00990,Neon of Horizon,Milo Ito,Gold EP,Rock,Independent,2024-04-25,215,False,138,0.824
+TR00991,Thunder of Wildfire,Golden Echo,Echoes Vol. 2,Pop,Kestrel Audio,2021-02-23,164,False,96,0.869
+TR00992,Silver and Static,Indigo Wolves,Thunder Vol. 1,Rock,Kestrel Audio,2017-08-22,202,False,130,0.864
+TR00993,Satellite,The Golden Avenue,Static Vol. 2,Pop ,Kestrel Audio,2017-07-29,120,True,120,0.712
+TR00994,Highway Midnight,Cass Hart,Window EP,Hip-Hop,Independent,2019-07-31,182,False,99,0.749
+TR00995,Afterglow and Window,static orchard,Echoes EP,Jazz,Northlight Records,2022-12-28,110,False,83,0.239
+TR00996,Polaroid Skyline,Solar Gardens,Cherry Sessions,ROCK,Kestrel Audio,2024-02-15,146,True,105,0.748
+TR00997,Daydream,Remy Wren,Satellite Sessions,Indie,Kestrel Audio,2019-05-25,174,False,93,0.552
+TR00998,Shadows Rain,The Paper Tigers,Bloom,Electronic,Sidewalk Sounds,2025-01-19,202,False,127,0.794
+TR00999,Gravity Horizon,The Northern Echo,Afterglow EP,LATIN,Independent,2025-05-16,195,False,99,0.846
+TR01000,Skyline Shadows,Milo Ito,Rain Vol. 1,Rock,Independent,2024-05-13,202,False,118,0.619
+TR01001,Heartbeat Gravity,Saint Lanterns,Rain Sessions,Pop,Kestrel Audio,2022-03-16,220,False,123,0.7
+TR01002,Echoes for Neon,Northern Orchard,Bloom,Indie,Bluebird Music,2022-01-07,234,False,95,0.549
+TR01003,Window of Gravity,Yuki Quinn,Highway Vol. 1,Hip-Hop,Bluebird Music,2024-01-16,108,False,95,0.847
+TR01004,Gravity after Bloom,Yuki Hart,Shadows Tapes,Hip-Hop,Independent,2025-02-22,144,False,93,0.573
+TR01005,Polaroid,Glass Tides,Window Vol. 2,Electronic,Bluebird Music,2016-03-11,253,False,128,0.706
+TR01006,Midnight for Echoes,Silent Parade,Heartbeat Sessions,Hip-Hop,Bluebird Music,2024-10-01,220,False,93,0.626
+TR01007,Fever after Neon,Neon Tigers,Afterglow EP,Pop,Independent,2024-06-06,211,False,126,0.789
+TR01008,Daydream after Dreams,Cass Marsh,Paper Vol. 1,Pop,Independent,2016-10-22,150,False,107,0.854
+TR01009,Polaroid Cherry,Elio Vale,Neon Vol. 2,R&B,Sidewalk Sounds,2023-04-28,226,False,81,0.465
+TR01010,Midnight,Saint Rivers,Bloom Vol. 2,Pop,Independent,2022-05-18,105,False,116,0.847
+TR01011,Daydream on Polaroid,Odin Delacroix,Silver EP,Electronic,Kestrel Audio,2023-04-02,237,False,128,0.965
+TR01012,Skyline Neon,The Static Gardens,Highway Sessions,Lo-Fi,Northlight Records,2018-12-14,202,False,90,0.377
+TR01013,Lights for Runaway,Golden Orchard,Window Vol. 2,Electronic,Kestrel Audio,2017-12-16,166,False,126,0.906
+TR01014,Satellite after Polaroid,  zara quinn ,Satellite EP,Electronic,Sidewalk Sounds,2025-11-28,187,False,118,0.917
+TR01015,Satellite Dreams,The Copper Motel,Afterglow Tapes,Pop ,Kestrel Audio,2017-05-11,175,False,104,0.892
+TR01016,Dreams,The Saint Signal,Dreams Tapes,Electronic,Sidewalk Sounds,2023-06-13,201,False,118,0.919
+TR01017,Summer Polaroid ,Milo Quinn,Ocean EP,Pop,Northlight Records,2017-11-10,219,True,98,0.871
+TR01018,Ocean for Heartbeat,Wild Echo,Satellite Tapes,hip-hop,Kestrel Audio,2017-10-30,241,True,93,0.81
+TR01019,Fever Summer,The Northern Echo,Gravity EP,Latin,Independent,2024-07-05,218,False,108,0.721
+TR01020,Silver Window,Velvet Arcade,Daydream EP,R&B,Northlight Records,2023-11-09,175,False,70,0.598
+TR01021,Bloom,The Solar Harbor,Gravity EP,Indie,Northlight Records,2018-02-20,214,False,125,0.481
+TR01022,Daydream in Window,The Faded Motel,Midnight Vol. 2,Electronic,Northlight Records,2025-06-24,138,False,126,0.822
+TR01023,Tides after Neon,Odin Wren,Silver Tapes,Electronic,Sidewalk Sounds,2017-05-15,154,False,132,0.774
+TR01024,Silver Cherry,Atomic Arcade,Rain Vol. 1,Lo-Fi ,Kestrel Audio,2025-06-18,263,True,72,0.316
+TR01025,Runaway Skyline,Electric Wolves,Runaway Vol. 1, Rock,Bluebird Music,2022-09-06,144,False,108,0.771
+TR01026,Lights and Ocean,Cass Brandt,Silver EP,Hip-Hop,Kestrel Audio,2022-06-16,221,True,84,0.731
+TR01027,Shadows Skyline,Cass Brandt,Cherry,Hip-Hop,Kestrel Audio,2017-10-17,192,False,90,0.681
+TR01028,Skyline Tides,Remy Adeyemi,Heartbeat Sessions, R&B,Sidewalk Sounds,2024-01-19,249,False,79,0.674
+TR01029,Dreams after Satellite,Yuki Lindqvist,Paper Vol. 2,Rock,Independent,2024-06-30,140,False,117,0.602
+TR01030,Rain,Yuki Ito,Gold Sessions,Hip-Hop,Bluebird Music,2018-12-05,151,True,93,0.572
+TR01031,Gravity,Wild Gardens,Heartbeat Sessions,Jazz,Bluebird Music,2020-01-23,233,True,91,0.495
+TR01032,Static Skyline,Esme Moreau,Heartbeat Vol. 2,Hip-Hop,Kestrel Audio,2025-03-27,230,True,81,0.56
+TR01033,Polaroid Shadows,Kai Rosen,Horizon Vol. 2, Indie,Sidewalk Sounds,2018-05-07,190,False,131,0.456
+TR01034,Thunder and Satellite,Remy Wren,Ember Vol. 1,Indie,Kestrel Audio,2018-09-15,144,False,95,0.784
+TR01035,Horizon after Ocean,Elio Castell,Static EP,Pop,Independent,2024-03-13,193,False,120,0.628
+TR01036,Skyline,Kai Adeyemi,Wildfire Tapes,R&B,Bluebird Music,2021-04-15,225,False,68,0.492
+TR01037,Fever for Midnight,Atomic Machines,Fever Vol. 2,jazz,Northlight Records,2025-07-08,196,False,104,0.522
+TR01038,Satellite for Heartbeat,The Velvet Atlas,Bloom,Electronic,Sidewalk Sounds,2019-01-08,228,True,123,0.798
+TR01039,Rain Gravity,Yuki Quinn,Echoes Sessions,Hip-Hop,Bluebird Music,2020-04-06,259,True,80,0.75
+TR01040,Highway Runaway,Copper Owls,Summer Tapes, Hip-Hop,Sidewalk Sounds,2024-04-07,219,True,89,0.761
+TR01041,Summer Daydream,Static Comets,Echoes EP,Pop,Kestrel Audio,2021-05-19,199,False,95,0.863
+TR01042,Cherry,Theo Quinn,Heartbeat Sessions,Pop,Kestrel Audio,2019-04-27,189,False,116,0.625
+TR01043,Shadows,The Wild Wolves,Static Vol. 1,Electronic,Kestrel Audio,2024-12-13,184,False,130,0.796
+TR01044,Cherry Skyline,Remy Wren,Neon Sessions,INDIE,Kestrel Audio,2025-11-13,302,True,115,0.515
+TR01045,Dreams under Ember,Kai Castell,Dreams Vol. 1,Electronic,Independent,2023-08-26,257,False,122,0.671
+TR01046,Wildfire,Velvet Echo,Cherry EP,Rock,Sidewalk Sounds,2017-11-19,220,False,115,0.918
+TR01047,Static Heartbeat,Atomic Rivers,Gravity,Rock,Northlight Records,2017-07-11,256,False,135,0.621
+TR01048,Gold Polaroid,Northern Orchard,Dreams,Indie,Bluebird Music,2022-08-06,211,False,108,0.523
+TR01049,Wildfire,The Hollow Ghosts,Cherry Sessions,R&B,Bluebird Music,2016-11-26,229,False,81,0.396
+TR01050,Heartbeat Rain,Neon Saints,Midnight Tapes,Indie,Independent,2022-04-29,217,False,96,0.428
+TR01051,Thunder Shadows,Lucky Echo,Ocean Vol. 1,Electronic,Sidewalk Sounds,2022-09-11,182,False,132,0.652
+TR01052,Wildfire,Zara Lindqvist,Afterglow EP,Pop,Independent,2025-07-23,222,False,106,0.581
+TR01053,Static Midnight,Milo Ito,Gravity,Hip-Hop,Independent,2021-12-29,229,False,82,0.627
+TR01054,Cherry Paper,Velvet Echo,Rain Tapes,Hip-Hop,Sidewalk Sounds,2024-01-07,234,True,85,0.58
+TR01055,Ember Tides,Elio Vale,Highway Vol. 1,R&B,Sidewalk Sounds,2017-08-29,220,False,99,0.48
+TR01056,Runaway Polaroid,Remy Solis,Static,Electronic,Northlight Records,2019-09-21,217,True,130,0.762
+TR01057,Dreams of Window,The Saint Gardens,Polaroid Tapes,Rock,Sidewalk Sounds,2017-06-23,215,False,119,0.903
+TR01058,Rain Dreams,Northern Orchard,Midnight Tapes, Indie,Bluebird Music,2016-12-27,174,False,99,0.424
+TR01059,Satellite under Ember,Zara Quinn,Fever,Electronic,Sidewalk Sounds,2025-01-03,225,False,118,0.692
+TR01060,Satellite,Elio Castell,Highway Tapes,Pop,Independent,2022-07-30,206,False,107,0.565
+TR01061,Heartbeat Thunder,Cass Vale,Heartbeat EP,R&B,Sidewalk Sounds,2016-05-08,193,False,93,0.51
+TR01062,Satellite after Neon,Cass Vale,Ocean Vol. 1,R&B,Sidewalk Sounds,2017-04-17,152,False,69,0.514
+TR01063,Dreams Ember,The Wandering Mirrors,Bloom Sessions,POP,Sidewalk Sounds,2017-12-07,175,False,100,0.831
+TR01064,Skyline on Skyline,Northern Signal,Runaway Sessions,Hip-Hop,Bluebird Music,2025-02-06,177,True,92,0.829
+TR01065,Horizon Velocity,Lunar Saints,Static Vol. 1,Pop,Independent,2024-11-03,243,False,114,0.762
+TR01066,Window Paper,Milo Castell,Window Tapes,Pop,Sidewalk Sounds,2022-02-09,196,False,102,0.581
+TR01067,Wildfire under Echoes,The Northern Atlas,Static Vol. 2,Electronic,Independent,2016-05-21,195,False,128,0.854
+TR01068,Ocean,Kai Rosen,Shadows Tapes,Electronic,Sidewalk Sounds,2019-09-27,107,False,123,0.916
+TR01069,Skyline,Neon Saints,Midnight Tapes,Indie,Independent,2021-05-10,203,False,134,0.496
+TR01070,Bloom Skyline,Midnight Owls,Bloom Vol. 1,R&B,Kestrel Audio,2016-04-07,231,False,94,0.49
+TR01071,Wildfire in Skyline,Zara Wren,Daydream Vol. 1,Hip-Hop,Kestrel Audio,2020-12-18,253,False,82,0.679
+TR01072,Gravity for Wildfire,Atomic Arcade,Ocean EP,Latin,Kestrel Audio,2024-11-09,182,False,102,0.791
+TR01073,Gold Gravity,The Velvet Atlas,Gold EP,Electronic,Sidewalk Sounds,2024-05-19,213,True,120,0.777
+TR01074,Paper Thunder,Zara Wren,Horizon Tapes,Electronic,Kestrel Audio,2020-06-13,152,False,118,0.799
+TR01075,Summer Summer,Neon Echo,Tides Vol. 2,Pop,Independent,2022-08-20,244,False,102,0.578
+TR01076,Echoes in Dreams,Wandering Rivers ,Rain Vol. 1,Rock,Independent,2024-10-13,124,False,132,0.879
+TR01077,Heartbeat of Tides,Sana Moreau,Summer, Hip-Hop,Bluebird Music,2025-10-25,134,False,84,0.617
+TR01078,Echoes on Fever,Remy Adeyemi,Heartbeat,R&B,Sidewalk Sounds,2020-11-16,192,False,87,0.635
+TR01079,Summer Lights,Sana Solis,Neon EP,R&B,Northlight Records,2022-07-26,222,False,77,0.392
+TR01080,Ember after Dreams,Zara Brandt,Ocean Vol. 1,Rock,Kestrel Audio,2016-12-18,246,False,102,0.669
+TR01081,Daydream Rain,Lior Rosen,Tides Tapes,Pop,Sidewalk Sounds,2017-07-19,169,False,117,0.84
+TR01082,Lights Afterglow ,Velvet Echo,Rain Sessions,Hip-Hop,Sidewalk Sounds,2018-02-23,257,True,95,0.757
+TR01083,Ocean for Cherry,Crimson Tigers,Runaway Sessions,Electronic,Kestrel Audio,2023-06-15,165,False,119,0.902
+TR01084,Midnight,The Velvet Atlas,Ocean Vol. 1,Electronic,Sidewalk Sounds,2021-12-13,202,False,131,0.858
+TR01085,Afterglow Shadows,Midnight Mirrors,Lights Tapes,R&B,Bluebird Music,2021-07-28,290,False,71,0.614
+TR01086,Rain in Cherry,The Crimson Machines,Wildfire Tapes,Indie,Sidewalk Sounds,2017-01-26,178,False,93,0.76
+TR01087,Ember Heartbeat,The Paper Signal,Bloom Sessions,Rock,Bluebird Music,2018-06-27,207,False,114,0.9
+TR01088,Midnight after Window,Ari Solis,Velocity,Latin,Independent,2018-04-19,201,False,108,0.865
+TR01089,Polaroid of Skyline,Broken Lanterns,Neon EP,R&B,Independent,2022-01-18,299,False,69,0.548
+TR01090,Ocean Window,Milo Moreau,Afterglow Vol. 2,Rock,Northlight Records,2020-05-27,261,False,111,0.621
+TR01091,Neon Fever, Silent Avenue,Daydream Vol. 1,  electronic ,Kestrel Audio,2025-03-16,148,False,127,0.965
+TR01092,Midnight,Milo Moreau,Satellite Vol. 1,Rock,Northlight Records,2021-12-03,193,False,143,0.868
+TR01093,Polaroid under Thunder,Remy Adeyemi,Horizon Tapes,R&B,Sidewalk Sounds,2024-07-31,218,False,86,0.458
+TR01094,Wildfire in Midnight,The Faded Motel,Neon EP, Electronic,Northlight Records,2022-08-24,216,False,130,0.765
+TR01095,Velocity on Gravity,Juno Ito,Runaway Vol. 1,R&B,Sidewalk Sounds,2019-04-14,187,False,96,0.49
+TR01096,Ocean,Wild Arcade,Silver,Hip-Hop,Bluebird Music,2020-02-08,252,False,88,0.807
+TR01097,Polaroid in Static,Lior Rosen,Silver Vol. 2,Hip-Hop ,Sidewalk Sounds,2020-12-12,222,True,100,0.72
+TR01098,Heartbeat Skyline,Lunar Kites,Skyline EP,Electronic,Sidewalk Sounds,2024-07-02,246,True,126,0.703
+TR01099,Echoes,Kai Brandt,Wildfire Vol. 2,Latin,Northlight Records,2025-09-27,134,False,103,0.679
+TR01100,Horizon,The Copper Motel,Gold Vol. 2,Pop,Kestrel Audio,2017-03-27,261,False,111,0.647
+TR01101,Shadows,Theo Ito,Paper Tapes,R&B,Independent,2025-11-04,213,False,73,0.562
+TR01102, Bloom of Gold,Zara Quinn,Afterglow Tapes,Electronic,Sidewalk Sounds,2025-08-07,257,True,120,0.688
+TR01103,Cherry,Leila Ito,Skyline EP,Indie,Kestrel Audio,2019-05-17,152,False,98,0.415
+TR01104,Midnight Heartbeat,Lunar Machines,Highway Tapes,Pop,Northlight Records,2020-01-05,214,False,108,0.807
+TR01105,Daydream in Wildfire,The Wandering Tigers,Gravity Vol. 2,Hip-Hop,Kestrel Audio,2018-09-19,303,True,98,0.733
+TR01106,Shadows Echoes,Lucky Mirrors,Midnight Vol. 2,Indie,Sidewalk Sounds,2023-03-11,165,False,93,0.754
+TR01107,Satellite Static,The Static Gardens,Shadows Vol. 1,Pop,Northlight Records,2021-12-12,209,False,123,0.8
+TR01108,Summer of Echoes,Silent Tides,Bloom Vol. 1,Rock,Northlight Records,2025-08-05,223,False,103,0.654
+TR01109,Velocity of Runaway,Silent Avenue,Dreams EP,Electronic,Kestrel Audio,2024-11-05,231,False,131,0.771
+TR01110,Afterglow Wildfire,Milo Ito,Fever Tapes,Rock,Independent,2024-06-12,215,False,109,0.818
+TR01111,Highway in Dreams,Electric Parade,Thunder Vol. 1,Pop,Kestrel Audio,2021-02-27,144,False,122,0.824
+TR01112,Polaroid for Cherry,Milo Quinn,Rain EP,Pop,Northlight Records,2023-05-14,228,False,108,0.57
+TR01113,Paper,The Lunar Ghosts,Static Tapes,Electronic,Bluebird Music,2022-07-11,162,False,130,0.842
+TR01114,Satellite,The Crimson Machines,Afterglow,Indie,Sidewalk Sounds,2024-02-29,193,False,106,0.664
+TR01115,Polaroid,Yuki Quinn,Shadows Vol. 1,Hip-Hop,Bluebird Music,2020-05-26,260,False,85,0.828
+TR01116,Afterglow in Polaroid,Pale Machines,Rain Tapes,Pop,Independent,2023-04-14,248,False,97,0.831
+TR01117,Velocity,Lunar Machines,Gold Vol. 1,Pop,Northlight Records,2024-05-30,205,False,99,0.828
+TR01118,Thunder Heartbeat,Golden Lanterns,Runaway Sessions,Hip-Hop,Independent,2024-03-16,230,False,95,0.637
+TR01119,Shadows,Copper Rivers,Ember Vol. 1,Electronic,Kestrel Audio,2020-06-07,224,False,124,0.897
+TR01120, Velocity Lights,Esme Delacroix,Echoes,Indie,Independent,2019-10-11,219,False,127,0.752
+TR01121,Tides Wildfire ,Velvet Arcade,Gravity EP,R&B,Northlight Records,2022-02-20,175,False,87,0.375
+TR01122,Shadows for Rain,The Northern Atlas,Paper Vol. 2,Electronic,Independent,2021-08-28,179,False,124,0.727
+TR01123,Lights Summer,Elio Ito,Ocean Tapes,Electronic,Independent,2024-12-23,212,False,127,0.889
+TR01124,thunder dreams,Crimson Orchard,Daydream Tapes,Latin,Bluebird Music,2020-06-17,185,False,104,0.814
+TR01125,Velocity under Rain,Elio Vale,Shadows Vol. 2,R&B,Sidewalk Sounds,2020-03-29,147,False,71,0.418
+TR01126,Static,Pale Ghosts,Paper Sessions,Rock ,Northlight Records,2021-06-26,199,False,105,0.662
+TR01127,Skyline Lights,Velvet Machines,Horizon Sessions,ELECTRONIC,Independent,2019-07-02,247,False,122,0.834
+TR01128,Gravity Static,Kai Lindqvist,Tides Vol. 1,Pop,Sidewalk Sounds,2018-05-14,237,False,125,0.636
+TR01129,Daydream Velocity,The Glass Ghosts,Silver,Hip-Hop,Sidewalk Sounds,2022-09-02,228,True,99,0.592
+TR01130,Static and Paper,Ari Wren,Velocity,Pop,Sidewalk Sounds,2022-09-27,229,False,127,0.871
+TR01131,Afterglow Lights,The Wandering Tigers,Bloom Vol. 2,Hip-Hop,Kestrel Audio,2017-03-02,198,True,86,0.583
+TR01132,Summer under Paper,The Wild Orchard,Fever,Rock,Northlight Records,2020-02-07,188,False,121,0.668
+TR01133,Echoes after Rain,Ari Lindqvist,Gravity EP,Hip-Hop,Northlight Records,2024-08-28,182,True,99,0.601
+TR01134,Silver in Runaway,Broken Kites,Rain Vol. 2,Pop,Bluebird Music,2024-08-20,197,False,108,0.859
+TR01135,Dreams,Silent Parade,Wildfire,Latin,Bluebird Music,2023-01-25,247,False,102,0.657
+TR01136,Highway,Paper Lanterns,Paper Tapes,Hip-Hop,Kestrel Audio,2022-04-06,242,False,99,0.596
+TR01137,Rain Runaway,The Glass Echo,Polaroid EP,Rock,Sidewalk Sounds,2024-03-05,187,False,101,0.742
+TR01138,Skyline Paper,Cass Vale,Highway,R&B,Sidewalk Sounds,2025-07-05,139,False,80,0.62
+TR01139,Runaway for Ember,Neon Arcade,Gold Vol. 2,Rock,Independent,2017-07-03,191,False,147,0.836
+TR01140,Daydream,Lunar Foxes,Cherry Vol. 2,Latin,Sidewalk Sounds,2025-09-18,170,False,94,0.704
+TR01141,Paper,Remy Wren,Silver,Indie,Kestrel Audio,2020-12-10,160,False,98,0.632
+TR01142,THUNDER SILVER,Sana Castell,Afterglow Vol. 2,Indie,Independent,2024-03-05,153,False,121,0.409
+TR01143,Velocity on Bloom,Nova Moreau,Horizon Sessions,Pop,Kestrel Audio,2017-03-07,179,False,128,0.88
+TR01144,Highway,Remy Kenji,Shadows EP,Hip-Hop,Independent,2023-09-09,220,True,99,0.6
+TR01145,Paper Ember,The Wild Wolves,Daydream Tapes,Electronic,Kestrel Audio,2024-06-16,215,False,126,0.849
+TR01146,Midnight of Fever,Indigo Ghosts,Gold Vol. 2,Indie,Independent,2020-07-31,202,False,120,0.505
+TR01147,Afterglow Skyline,The Wandering Tigers,Cherry,Pop,Kestrel Audio,2016-05-19,158,True,117,0.776
+TR01148,Fever,Rafa Marsh,Velocity Vol. 1,Rock,Sidewalk Sounds,2025-11-11,243,False,103,0.776
+TR01149,Polaroid Paper,ATOMIC ARCADE,Summer Sessions,Lo-Fi,Kestrel Audio,2023-08-11,186,False,73,0.164
+TR01150,Static Daydream,Yuki Lindqvist,Daydream EP,Rock,Independent,2019-04-09,185,False,102,0.732
+TR01151,Silver Polaroid,Leila Ito,Rain Tapes, Indie,Kestrel Audio,2024-07-01,208,False,130,0.659
+TR01152,Window Horizon,Indigo Wolves,Skyline Vol. 2,Hip-Hop,Kestrel Audio,2020-05-08,208,True,93,0.648
+TR01153,satellite,Ari Lindqvist,Highway Tapes,Hip-Hop,Northlight Records,2024-08-11,181,False,80,0.772
+TR01154,Neon,Yuki Lindqvist,Lights,R&B,Independent,2016-10-28,129,False,96,0.405
+TR01155,Cherry Echoes,Pale Satellites,Paper Tapes,Pop,Kestrel Audio,2020-05-11,175,False,117,0.599
+TR01156,Afterglow of Heartbeat,Nova Adeyemi,Heartbeat EP,Pop,Sidewalk Sounds,2016-11-10,187,False,100,0.64
+TR01157,DREAMS CHERRY,Golden Echo,Velocity Sessions,Pop,Kestrel Audio,2018-01-26,243,True,114,0.796
+TR01158,Dreams,Indigo Wolves,Summer Tapes,Hip-Hop,Kestrel Audio,2018-04-11,138,True,96,0.615
+TR01159,Rain,Sana Marsh,Rain Vol. 2,  hip-hop ,Sidewalk Sounds,2018-09-06,269,False,95,0.609
+TR01160,Echoes in Ember,Esme Moreau,Dreams EP,HIP-HOP,Kestrel Audio,2020-05-03,234,False,95,0.794
+TR01161,Fever and Bloom,Lucky Echo,Window Tapes,Electronic,Sidewalk Sounds,2025-03-29,171,False,122,0.724
+TR01162,Window Silver,Saint Kites,Summer,Hip-Hop,Independent,2024-02-23,182,True,81,0.71
+TR01163,Midnight after Wildfire,Remy Adeyemi,Thunder,R&B,Sidewalk Sounds,2025-07-07,119,False,83,0.486
+TR01164,Runaway for Skyline,Odin Marsh,Tides EP,pop,Kestrel Audio,2019-11-04,193,False,117,0.814
+TR01165,Rain in Neon,Crimson Arcade,Neon Tapes,Electronic,Kestrel Audio,2017-12-17,189,False,132,0.934
+TR01166,Horizon,Wild Arcade,Bloom Tapes,Hip-Hop,Bluebird Music,2022-11-22,252,True,85,0.707
+TR01167,Summer in Wildfire,Cass Marsh,Ocean Vol. 2,Pop,Independent,2024-04-26,208,False,129,0.578
+TR01168,Paper,Ari Okafor,Heartbeat EP,Hip-Hop,Kestrel Audio,2017-07-13,321,True,97,0.808
+TR01169,Ocean,Glass Motel,Summer,R&B,Sidewalk Sounds,2018-05-06,140,False,85,0.418
+TR01170,Gravity in Satellite,Golden Orchard,Echoes EP,Jazz,Kestrel Audio,2016-10-02,219,False,126,0.349
+TR01171,Highway after Ember,Lior Brandt,Horizon Tapes,Hip-Hop,Sidewalk Sounds,2022-06-25,199,True,90,0.83
+TR01172,Satellite,Faded Kites,Daydream Vol. 2,Pop,Kestrel Audio,2018-04-15,178,False,117,0.635
+TR01173,Silver of Skyline,Sana Castell,Gold Sessions,Indie,Independent,2016-07-15,158,False,105,0.634
+TR01174,Window Velocity,The Northern Echo,Static,Latin,Independent,2025-09-20,140,False,106,0.892
+TR01175,Thunder Window,Atomic Comets,Velocity Tapes,Indie,Northlight Records,2021-03-16,166,False,94,0.727
+TR01176,Runaway and Dreams,Theo Okafor,Horizon Vol. 1,Latin,Sidewalk Sounds,2025-10-12,199,False,91,0.912
+TR01177,Gravity,Electric Parade,Silver Tapes,Electronic,Kestrel Audio,2021-08-30,248,True,128,0.736
+TR01178,Echoes Dreams,The Golden Tigers,Thunder Vol. 1,Electronic,Kestrel Audio,2023-07-02,185,False,129,0.9
+TR01179,Bloom Runaway,Ari Lindqvist,Ember,Hip-Hop,Northlight Records,2024-12-25,211,True,94,0.591
+TR01180,Silver Ember,Theo Lindqvist,Static Tapes,Hip-Hop,Independent,2024-10-04,280,True,86,0.727
+TR01181,Cherry for Midnight,Northern Orchard,Polaroid Vol. 1,Indie,Bluebird Music,2020-10-25,235,False,90,0.642
+TR01182,Thunder Summer,Yuki Moreau,Cherry EP,Pop,Kestrel Audio,2022-07-05,207,False,97,0.873
+TR01183,Cherry Afterglow,Cass Marsh,Neon Sessions,Pop,Independent,2020-11-13,262,False,112,0.585
+TR01184,Neon Heartbeat,Zara Wren,Highway,Electronic,Kestrel Audio,2024-11-12,226,False,120,0.898
+TR01185,Polaroid in Window,Remy Kenji,Rain Tapes,  indie ,Independent,2021-09-15,118,False,99,0.474
+TR01186,Heartbeat Static,Elio Vale,Highway,r&b,Sidewalk Sounds,2019-03-01,293,False,68,0.516
+TR01187,Lights Static,Static Lanterns,Daydream Vol. 1,Rock,Northlight Records,2021-05-08,202,False,126,0.935
+TR01188,Summer of Highway,Neon Signal,Gravity Sessions,Pop,Bluebird Music,2017-09-08,189,False,108,0.765
+TR01189,Window Static,Elio Ito,Window Vol. 1,Electronic,Independent,2023-02-26,217,False,122,0.754
+TR01190,Paper Neon,Zara Wren,Horizon Tapes,Electronic,Kestrel Audio,2021-02-14,220,False,120,0.922
+TR01191,Rain,The Northern Atlas,Gravity Tapes,Electronic,Independent,2019-07-19,189,False,130,0.677
+TR01192,Rain,Neon Arcade,Rain Vol. 1,Rock,Independent,2016-06-09,228,False,122,0.711
+TR01193,Horizon under Summer,Midnight Owls,Cherry Vol. 2,Rock,Kestrel Audio,2020-02-19,186,True,106,0.637
+TR01194,Ocean in Silver,Wild Gardens,Velocity,Jazz,Bluebird Music,2016-02-13,200,False,114,0.51
+TR01195,Thunder,The Northern Echo,Gravity Vol. 2,LATIN,Independent,2023-05-06,170,False,106,0.84
+TR01196,Ember,Zara Lindqvist,Satellite Sessions,Pop,Independent,2017-01-19,199,False,97,0.568
+TR01197,Fever,Odin Wren,Satellite Tapes,Electronic,Sidewalk Sounds,2025-10-02,229,False,122,0.818
+TR01198,Gravity in Neon,Esme Moreau,Gravity EP,Pop,Kestrel Audio,2024-05-31,105,False,95,0.858
+TR01199,Runaway,The Golden Arcade,Gravity Vol. 2,Latin,Northlight Records,2023-12-13,137,False,92,0.639
+TR01200,Gold in Tides,The Golden Tigers,Runaway,Electronic,Kestrel Audio,2017-06-23,195,False,118,0.778
