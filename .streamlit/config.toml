@@ -3,3 +3,26 @@ address = "localhost"
 
 [browser]
 gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# Same palette as the Cadence Power BI report: light canvas, one indigo accent.
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F6F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+linkColor = "#4F46E5"
+borderColor = "#E4E7EF"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+codeBackgroundColor = "#F1F2F8"
+dataframeHeaderBackgroundColor = "#F1F2F8"
+chartCategoricalColors = ["#4F46E5", "#14B8A6", "#F59E0B", "#EC4899", "#64748B"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F7FB"

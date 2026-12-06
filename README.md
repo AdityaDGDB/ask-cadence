@@ -11,15 +11,15 @@ Chat with a music streaming dataset in plain English. You ask a question, Gemini
 a SQL query, the app runs it against the data, then charts the result and explains it.
 Every answer shows the SQL behind it, so each number can be checked.
 
-![Ask Cadence answering which listening source gets skipped most](docs/app.jpg)
+![Ask Cadence home screen](docs/home.jpg)
 
 It is the conversational companion to the
 [Cadence Power BI dashboard](https://github.com/AdityaDGDB/music-streaming-analytics):
 same two CSV files, same cleaning rules, so both give the same numbers.
 
-| Trend questions get a line chart | Every answer shows its SQL and results |
-|---|---|
-| ![Monthly streams 2024-2025 as a line chart](docs/trend.jpg) | ![SQL and results panel](docs/sql.jpg) |
+| Comparisons get a bar chart | Trends get a line chart | Every answer shows its SQL |
+|---|---|---|
+| ![Skip rate by listening source as a bar chart](docs/app.jpg) | ![Monthly streams 2024-2025 as a line chart](docs/trend.jpg) | ![SQL and results panel](docs/sql.jpg) |
 
 ## Features
 
@@ -128,7 +128,13 @@ or after 8 steps.
 
 ### Presentation layer: `app.py`
 
-- Chat interface with three example questions in the sidebar and a *Clear chat* button.
+- A light theme that matches the Cadence Power BI report: same indigo accent
+  (`#4F46E5`), light canvas and rounded cards. It is set in `.streamlit/config.toml`,
+  with a little extra CSS in `app.py`.
+- A header card, plus dataset stats (streams, listeners, tracks, markets) that are
+  queried live from the database.
+- Four suggested questions on the empty screen, a *New chat* button and a short
+  "How it works" guide in the sidebar.
 - Each answer shows the explanation, then a chart if Gemini asked for one, then an
   expandable **SQL and results** panel with every query and its result table.
 - Rate limits (HTTP 429), other API errors and network failures each show a clear
@@ -161,6 +167,7 @@ ask-cadence/
 │   └── tracks.csv      # 1,200 tracks
 ├── tests/
 │   └── test_app.py     # offline tests
+├── .streamlit/config.toml  # theme
 ├── docs/               # screenshots
 └── requirements.txt
 ```
