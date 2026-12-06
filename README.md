@@ -1,4 +1,11 @@
-# Ask Cadence
+# Cadence · Ask Cadence (AI Data Assistant)
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-8%20passing-2EA44F)
 
 Chat with a music streaming dataset in plain English. You ask a question, Gemini writes
 a SQL query, the app runs it against the data, then charts the result and explains it.
@@ -9,6 +16,18 @@ Every answer shows the SQL behind it, so each number can be checked.
 It is the conversational companion to the
 [Cadence Power BI dashboard](https://github.com/AdityaDGDB/music-streaming-analytics):
 same two CSV files, same cleaning rules, so both give the same numbers.
+
+| Trend questions get a line chart | Every answer shows its SQL and results |
+|---|---|
+| ![Monthly streams 2024-2025 as a line chart](docs/trend.jpg) | ![SQL and results panel](docs/sql.jpg) |
+
+## Features
+
+- **Plain-English questions:** no SQL knowledge needed.
+- **Automatic charts:** the model picks a bar chart for comparisons and a line chart for trends.
+- **Transparent answers:** the SQL and result table behind every answer are one click away.
+- **Follow-up questions:** the chat keeps context across turns.
+- **Safe by design:** the model's SQL is read-only, time limited and row capped.
 
 ## Quick start
 
@@ -142,7 +161,7 @@ ask-cadence/
 │   └── tracks.csv      # 1,200 tracks
 ├── tests/
 │   └── test_app.py     # offline tests
-├── docs/app.jpg
+├── docs/               # screenshots
 └── requirements.txt
 ```
 
