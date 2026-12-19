@@ -29,6 +29,25 @@ same two CSV files, same cleaning rules, so both give the same numbers.
 - **Follow-up questions:** the chat keeps context across turns.
 - **Safe by design:** the model's SQL is read-only, time limited and row capped.
 
+## Product thinking
+
+| | |
+|---|---|
+| **Problem** | Business teams have questions every day ("which source gets skipped most?") but each one waits in an analyst's queue, and a dashboard only answers the questions someone predicted. |
+| **User** | A content or marketing lead who knows the business, not SQL. |
+| **Job to be done** | Get a trustworthy number, with a chart, in under a minute, and be able to check it. |
+| **Why trust it** | Every answer shows its SQL and result table. The cleaning rules match the Power BI report, so both give the same numbers. |
+| **Out of scope** | Writing to data, forecasting, questions the data can't answer (the agent says so instead of guessing). |
+
+**Key decisions**
+
+- **Show the working, always.** Trust is the product. A correct number nobody believes is worth nothing, so the SQL panel is one click away on every answer.
+- **One tool, not many.** A single `run_sql` tool (that also picks the chart) is easier to evaluate and harder to misuse than a toolbox.
+- **Small, fast model by default** (`flash-lite`). The hard part is the schema prompt, not raw model power, and analysts will ask many questions a day.
+- **Guardrails in the database, not only in the prompt.** Prompts can be ignored; a SQLite authorizer can't.
+
+**What I'd measure in production:** questions per active user per week · % of answers where the user opens the SQL panel (trust signal) · % of questions answered without an analyst · wrong-answer reports per 100 questions.
+
 ## Quick start
 
     pip install -r requirements.txt
@@ -200,3 +219,5 @@ They check that:
 ## Notes
 
 The data is simulated. Questions count against your Gemini API quota or billing.
+
+Related projects: [PRD Review Panel](https://github.com/AdityaDGDB/prd-review-panel), [App Review Insights](https://github.com/AdityaDGDB/app-review-insights) and [Prompt A/B Evaluation](https://github.com/AdityaDGDB/prompt-ab-eval).
